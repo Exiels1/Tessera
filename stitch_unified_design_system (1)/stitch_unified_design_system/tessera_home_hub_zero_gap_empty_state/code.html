@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - Home Hub Empty State</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#002115",
+                        "obsidian-rose-surface": "#17141A",
+                        "text-primary": "#F5F0F0",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "surface-container": "#201f21",
+                        "primary-container": "#e8b4c8",
+                        "on-error-container": "#ffdad6",
+                        "emerald-eclipse-bg": "#060B08",
+                        "on-tertiary": "#203619",
+                        "secondary-fixed": "#5ffdc1",
+                        "primary-fixed": "#ffd8e6",
+                        "inverse-primary": "#7c5264",
+                        "surface-dim": "#141315",
+                        "outline": "#9c8d91",
+                        "surface-container-high": "#2b292c",
+                        "secondary-container": "#00c991",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "inverse-surface": "#e6e1e4",
+                        "surface-variant": "#363436",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "tertiary": "#cbe6bd",
+                        "inverse-on-surface": "#313032",
+                        "on-tertiary-fixed": "#0b2006",
+                        "tertiary-fixed": "#cfebc1",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "primary-fixed-dim": "#edb8cc",
+                        "on-surface": "#e6e1e4",
+                        "on-surface-variant": "#d3c2c7",
+                        "on-secondary-container": "#004e36",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "tertiary-container": "#afcaa2",
+                        "surface-container-low": "#1c1b1d",
+                        "primary": "#ffd2e2",
+                        "surface-container-highest": "#363436",
+                        "surface-bright": "#3a383b",
+                        "surface": "#141315",
+                        "on-secondary": "#003826",
+                        "on-error": "#690005",
+                        "error": "#ffb4ab",
+                        "text-secondary": "#B8AEB2",
+                        "on-primary": "#482535",
+                        "surface-container-lowest": "#0f0e10",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "secondary": "#41e5ab",
+                        "on-primary-container": "#6b4455",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "on-tertiary-container": "#3e5636",
+                        "on-secondary-fixed-variant": "#005139",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "surface-tint": "#edb8cc",
+                        "on-primary-fixed": "#301120",
+                        "emerald-eclipse-surface": "#101815",
+                        "on-background": "#e6e1e4",
+                        "outline-variant": "#4f4448",
+                        "error-container": "#93000a",
+                        "background": "#141315",
+                        "obsidian-rose-surface-alt": "#1F1A21"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "vibe-gap": "8px",
+                        "stack-overlap": "-12px",
+                        "header-gap": "28px",
+                        "card-padding": "24px"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "title": ["Inter", "sans-serif"],
+                        "numeral": ["Inter", "sans-serif"],
+                        "caption": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "title": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            height: 100vh;
+            padding: 12px 16px;
+            gap: 12px;
+            box-sizing: border-box;
+            overflow: hidden;
+            background: #0B0A0C;
+            width: 390px;
+            margin: 0 auto;
+            color: #F5F0F0;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- SECTION A: HEADER -->
+<header class="h-[32px] w-full flex justify-between items-center">
+<div class="font-mono font-bold text-[12px] tracking-[2px] text-[#F5F0F0] uppercase">
+        TESSERA
+    </div>
+<div class="flex items-center gap-[4px] font-mono text-[11px] text-[#B8AEB2]">
+<i class="ti ti-cloud text-[13px]"></i>
+<span>72° · Abuja</span>
+</div>
+</header>
+<!-- SECTION B: HERO EMPTY CARD -->
+<main class="w-full bg-[#17141A] rounded-[32px] p-[24px_20px] flex flex-col justify-between items-center text-center shadow-[0_4px_16px_rgba(0,0,0,0.24)] box-border">
+<div class="w-full bg-[#120F15] rounded-[24px] border-[2px] border-dashed border-[rgba(255,255,255,0.22)] flex justify-center items-center flex-1 mb-[24px]">
+<i class="ti ti-hanger text-[#524B5A]" style="font-size: 64px !important;"></i>
+</div>
+<div class="flex flex-col items-center mb-[24px]">
+<h2 class="font-title text-[20px] font-bold text-[#F5F0F0] mb-[10px]">
+            Your closet's still filling in
+        </h2>
+<p class="font-body text-[13.5px] text-[#8F8993] max-w-[270px] leading-[1.5]">
+            Add 2 more items and Tessera can start building your first fit.
+        </p>
+</div>
+<button class="w-full h-[56px] rounded-full bg-gradient-to-r from-[#E8B4C8] to-[#D98FAA] text-[#3A1420] font-bold text-[16px] flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all duration-200">
+<i class="ti ti-plus text-[18px]"></i>
+        Add an item
+    </button>
+</main>
+<!-- SECTION C: BOTTOM NAV -->
+<nav class="h-[48px] w-full flex justify-around items-center">
+<div class="flex flex-col items-center justify-center text-[#E8B4C8] p-2 cursor-pointer">
+<i class="ti ti-home text-[20px]"></i>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5A555F] p-2 cursor-pointer hover:text-white transition-colors">
+<i class="ti ti-hanger text-[20px]"></i>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5A555F] p-2 cursor-pointer hover:text-white transition-colors">
+<i class="ti ti-calendar text-[20px]"></i>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5A555F] p-2 cursor-pointer hover:text-white transition-colors">
+<i class="ti ti-settings text-[20px]"></i>
+</div>
+</nav>
+</body></html>

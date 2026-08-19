@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Tessera - Archive Lookbook</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#201f21",
+                    "error": "#ffb4ab",
+                    "on-background": "#e6e1e4",
+                    "outline": "#9c8d91",
+                    "primary-fixed-dim": "#edb8cc",
+                    "surface-container-low": "#1c1b1d",
+                    "emerald-eclipse-surface": "#101815",
+                    "primary-fixed": "#ffd8e6",
+                    "emerald-eclipse-accent-strong": "#1FB582",
+                    "inverse-primary": "#7c5264",
+                    "on-tertiary": "#203619",
+                    "on-primary-fixed": "#301120",
+                    "primary-container": "#e8b4c8",
+                    "obsidian-rose-surface-alt": "#1F1A21",
+                    "on-tertiary-fixed-variant": "#364d2e",
+                    "surface-variant": "#363436",
+                    "surface-bright": "#3a383b",
+                    "secondary": "#41e5ab",
+                    "on-error": "#690005",
+                    "secondary-fixed-dim": "#39e0a6",
+                    "surface-container-high": "#2b292c",
+                    "secondary-container": "#00c991",
+                    "surface-container-lowest": "#0f0e10",
+                    "on-primary-container": "#6b4455",
+                    "obsidian-rose-accent-strong": "#D98FAA",
+                    "on-tertiary-container": "#3e5636",
+                    "surface-tint": "#edb8cc",
+                    "on-secondary": "#003826",
+                    "emerald-eclipse-surface-alt": "#16211C",
+                    "on-primary": "#482535",
+                    "text-primary": "#F5F0F0",
+                    "tertiary-fixed": "#cfebc1",
+                    "text-secondary": "#B8AEB2",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#313032",
+                    "primary": "#ffd2e2",
+                    "background": "#141315",
+                    "tertiary-container": "#afcaa2",
+                    "outline-variant": "#4f4448",
+                    "tertiary": "#cbe6bd",
+                    "on-surface": "#e6e1e4",
+                    "obsidian-rose-bg": "#0B0A0C",
+                    "on-primary-fixed-variant": "#623b4c",
+                    "inverse-surface": "#e6e1e4",
+                    "emerald-eclipse-bg": "#060B08",
+                    "surface-container-highest": "#363436",
+                    "on-surface-variant": "#d3c2c7",
+                    "divider": "rgba(255,255,255,0.08)",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#0b2006",
+                    "surface": "#141315",
+                    "obsidian-rose-surface": "#17141A",
+                    "on-secondary-container": "#004e36",
+                    "tertiary-fixed-dim": "#b3cea6",
+                    "surface-dim": "#141315",
+                    "on-secondary-fixed-variant": "#005139",
+                    "secondary-fixed": "#5ffdc1",
+                    "on-secondary-fixed": "#002115"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px",
+                    "card": "18px"
+            },
+            "spacing": {
+                    "vibe-gap": "8px",
+                    "card-padding": "24px",
+                    "header-gap": "28px",
+                    "stack-overlap": "-12px",
+                    "safe": "env(safe-area-inset-bottom)"
+            },
+            "fontFamily": {
+                    "title": ["Inter"],
+                    "display": ["Inter"],
+                    "caption": ["Inter"],
+                    "numeral": ["Inter"],
+                    "body": ["Inter"]
+            },
+            "fontSize": {
+                    "title": ["22px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "display": ["34px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "numeral": ["28px", {"lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600"}],
+                    "body": ["15px", {"lineHeight": "22px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background: radial-gradient(circle at 50% 15%, #221820 0%, #0B0A0C 70%);
+            background-attachment: fixed;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        .haptic-pulse:active {
+            transform: scale(0.98);
+            transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Material Symbols Fill Configuration */
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Disable scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="text-text-primary font-body antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-obsidian-rose-bg/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-header-gap h-16 w-full max-w-md mx-auto">
+<h1 class="font-title text-[22px] leading-[28px] font-bold text-text-primary tracking-tight">Archive</h1>
+<div class="flex items-center gap-1 bg-obsidian-rose-surface-alt px-3 py-1.5 rounded-full border border-divider cursor-pointer haptic-pulse">
+<span class="text-[13px] font-medium text-text-secondary">July 2026</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-md mx-auto px-4 mt-4 space-y-3">
+<!-- CARD 1: TODAY -->
+<article class="bg-obsidian-rose-surface rounded-[18px] p-3 flex items-center gap-4 border border-divider shadow-[0_4px_16px_rgba(0,0,0,0.24)] relative overflow-hidden haptic-pulse cursor-pointer group">
+<div class="w-20 h-20 bg-obsidian-rose-surface-alt overflow-hidden flex-shrink-0 border border-divider rounded-lg">
+<img alt="Today's Outfit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLuI564AM93k2q5Er9qKOMA7l7ocQryWcIugVOCdKFZkl3Q9EUx9MqPoF671UIt--BGYmI6JlaoEMJzIWiw61DOe1oB_bj4V-pprfvFQ2eeSM3glGt4o2kZjtrOi6p_kw-Jj-tTIL7tDmNcNj2QHZka-wghpEDrh532GYLP6As39NGTmvppQUA_2xX9LTpLwNOUN8P8CmyFMst0-eX7F7wWhF6-UcxtiAxrEKfthsjYxaofgnSfyzbdbfMQ"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-title text-[16px] leading-[22px] font-semibold text-text-primary truncate">Today (Jul 31)</h3>
+<div class="w-2 h-2 rounded-full bg-primary-container shadow-[0_0_8px_rgba(232,180,200,0.6)]"></div>
+</div>
+<p class="font-body text-[14px] leading-[20px] text-text-secondary truncate">Drippy · Half up, low and loose</p>
+</div>
+</article>
+<!-- CARD 2: YESTERDAY -->
+<article class="bg-obsidian-rose-surface rounded-[18px] p-3 flex items-center gap-4 border border-divider shadow-[0_4px_16px_rgba(0,0,0,0.24)] relative overflow-hidden haptic-pulse cursor-pointer group">
+<div class="w-20 h-20 bg-obsidian-rose-surface-alt overflow-hidden flex-shrink-0 border border-divider rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A stylish flat-lay composition of a minimalist monochromatic outfit featuring a crisp white button-down shirt, tailored black trousers, and sleek leather loafers. Soft, directional studio lighting casts delicate shadows, enhancing the textures of the fabrics against a dark, moody background. Professional fashion editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6cKp4oTVOnv3f0RLnZAVrPdxVdJxX2c6avzvRZkm8jlbIAThls9NvuFyrysaAJqzDd4vparHjqiTVJl1xzNbX-xvo7kUW6aNUtsGgDcYejVuKHMKAlFG9kwGDK3lTsHmij8FLRPW1nYep8w7RayQ8eXTehwTdTuJUiZj67CP_OV0f9DgPuX3glc743Gyo66G9tmXzg0gMorTm3eVvLUMSQUZycfqmI9p3De4dR-Qr1ZLeei0AiKbw"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-title text-[16px] leading-[22px] font-medium text-text-primary truncate">Yesterday (Jul 30)</h3>
+</div>
+<p class="font-body text-[14px] leading-[20px] text-text-secondary truncate">Serious · Neat part, pulled back</p>
+</div>
+</article>
+<!-- CARD 3: AUG 01 -->
+<article class="bg-obsidian-rose-surface rounded-[18px] p-3 flex items-center gap-4 border border-divider shadow-[0_4px_16px_rgba(0,0,0,0.24)] relative overflow-hidden haptic-pulse cursor-pointer group">
+<div class="w-20 h-20 bg-obsidian-rose-surface-alt overflow-hidden flex-shrink-0 border border-divider rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An energetic flat-lay of a vibrant summer outfit featuring a pastel floral sundress, strappy metallic sandals, and a woven straw tote bag. Bright, airy high-key lighting creates a fresh, warm atmosphere. The items are playfully arranged with dynamic overlaps against a subtle charcoal backdrop. High-quality fashion photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNN-OoKC6Ih89HVsgRRm1WOtRFn7uanYJRfQoZPsE6lltP706c1uZ1jSFVkVESsrmo54aAP_g2ZmY8qatUW6YYszLFpM9A2UtK5eTnLFIKgUezGxj14v1-7JU3BdDCRBohd490HgYg63GY8_-Vejy2v8VQzeJIJ34IqCMlynZRB4szbihZwWVo_Zc17Be4l8p6wCkDb6Y3NidfT16k3IQaJTJZhJnCIMdFyWtJGppRC9WAb3yy5ocx"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-title text-[16px] leading-[22px] font-medium text-text-primary truncate">Jul 29</h3>
+</div>
+<p class="font-body text-[14px] leading-[20px] text-text-secondary truncate">Attractive · Loose waves</p>
+</div>
+</article>
+<!-- CARD 4: JUL 31 (MISSED) -->
+<article class="bg-obsidian-rose-surface rounded-[18px] p-3 flex items-center gap-4 border border-divider opacity-55 relative overflow-hidden">
+<div class="w-20 h-20 bg-[#1F1A21] flex items-center justify-center flex-shrink-0 border border-divider/50 rounded-lg">
+<svg fill="none" height="32" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 22C16.9706 22 21 17.9706 21 13C21 10.3546 19.8519 8.27092 18.2576 6.64366C17.3879 5.75591 16.3262 4.95462 15.3432 4.07689C14.7314 3.53063 14.2818 2.8596 14.0747 2.0831C13.9785 1.72264 13.562 1.54583 13.2389 1.7289C11.5369 2.69344 10.2311 4.29828 9.53935 6.13627C8.59122 8.65584 9.17641 11.4552 10.8252 13.5284C10.9632 13.702 10.9625 13.9482 10.8239 14.1209C10.7061 14.2678 10.5188 14.3312 10.3402 14.2842C9.5539 14.0777 8.79979 13.7431 8.11867 13.2925C7.81056 13.0886 7.39704 13.266 7.34685 13.6358C7.11796 15.3223 7.57564 17.0605 8.6471 18.4239C9.53723 19.5566 10.7416 20.3563 12 20.7303V22Z" fill="#5A555F"></path>
+</svg>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-title text-[16px] leading-[22px] font-medium text-text-primary truncate">Jul 28</h3>
+</div>
+<p class="font-body text-[14px] leading-[20px] text-text-secondary truncate">Missed — no fit locked</p>
+</div>
+</article>
+<!-- CARD 5: JUL 30 -->
+<article class="bg-obsidian-rose-surface rounded-[18px] p-3 flex items-center gap-4 border border-divider shadow-[0_4px_16px_rgba(0,0,0,0.24)] relative overflow-hidden haptic-pulse cursor-pointer group mb-8">
+<div class="w-20 h-20 bg-obsidian-rose-surface-alt overflow-hidden flex-shrink-0 border border-divider rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A curated flat-lay of casual streetwear for a mobile app interface. The composition includes an olive green bomber jacket, classic blue straight-leg jeans, and white retro sneakers. Arranged with a casual 'tossed' aesthetic, casting ambient shadows on a deep obsidian surface. Clean, modern, high-contrast photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt5pHvKuIlIVD_8S77IzcB-duZacb2F_-YVgC7cvOKkRKMMvnct-72SLxPlXdnxyxDfSd46G9cmHGxotB1CeLK-86EE3X0Cd90UazDD7j_xdOPpsRIfYKuQXBSVJ1R5DOYzDkIvgSlcJf31GJ7CdZplDSYl40LeYCDx5u6OMm9IL8Hlp-jkm598QfVy3dRE15eGJ-Veqk1_Z_HSY1XZbugqsxMAyoSQLmWYbbbVSAVbwhYm6-2iuW_"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-title text-[16px] leading-[22px] font-medium text-text-primary truncate">Jul 27</h3>
+</div>
+<p class="font-body text-[14px] leading-[20px] text-text-secondary truncate">Normal · Tied back</p>
+</div>
+</article>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-sm z-50 h-16 rounded-full bg-obsidian-rose-surface border border-divider shadow-[0_8px_32px_rgba(0,0,0,0.4)] flex justify-around items-center px-6">
+<!-- Home (Inactive) -->
+<button class="flex flex-col items-center justify-center text-text-secondary opacity-70 hover:text-primary transition-colors haptic-pulse group w-12">
+<span class="material-symbols-outlined text-[24px] mb-0.5 group-hover:scale-110 transition-transform" data-icon="home">home</span>
+<span class="font-caption text-[10px]">Home</span>
+</button>
+<!-- Closet (Inactive) -->
+<button class="flex flex-col items-center justify-center text-text-secondary opacity-70 hover:text-primary transition-colors haptic-pulse group w-12">
+<span class="material-symbols-outlined text-[24px] mb-0.5 group-hover:scale-110 transition-transform" data-icon="checkroom">checkroom</span>
+<span class="font-caption text-[10px]">Closet</span>
+</button>
+<!-- Archive (Active) -->
+<button class="flex flex-col items-center justify-center text-primary-container font-bold haptic-pulse w-12">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px] mb-0.5" data-icon="inventory_2" data-weight="fill">inventory_2</span>
+<div class="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-primary-container shadow-[0_0_6px_rgba(232,180,200,0.8)]"></div>
+</div>
+<span class="font-caption text-[10px]">Archive</span>
+</button>
+<!-- Settings (Inactive) -->
+<button class="flex flex-col items-center justify-center text-text-secondary opacity-70 hover:text-primary transition-colors haptic-pulse group w-12">
+<span class="material-symbols-outlined text-[24px] mb-0.5 group-hover:scale-110 transition-transform" data-icon="settings">settings</span>
+<span class="font-caption text-[10px]">Settings</span>
+</button>
+</nav>
+</body></html>

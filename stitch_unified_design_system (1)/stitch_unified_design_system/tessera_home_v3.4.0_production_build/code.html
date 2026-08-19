@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Tessera - v3.4.0</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "emerald-eclipse-surface": "#101815",
+                "outline": "#9c8d91",
+                "secondary-fixed-dim": "#39e0a6",
+                "on-secondary": "#003826",
+                "on-secondary-container": "#004e36",
+                "on-error": "#690005",
+                "error-container": "#93000a",
+                "on-background": "#e6e1e4",
+                "surface-bright": "#3a383b",
+                "primary-fixed-dim": "#edb8cc",
+                "on-primary-container": "#6b4455",
+                "on-surface": "#e6e1e4",
+                "emerald-eclipse-surface-alt": "#16211C",
+                "text-secondary": "#B8AEB2",
+                "text-primary": "#F5F0F0",
+                "primary": "#ffd2e2",
+                "secondary": "#41e5ab",
+                "error": "#ffb4ab",
+                "on-surface-variant": "#d3c2c7",
+                "surface-container-highest": "#363436",
+                "tertiary-container": "#afcaa2",
+                "primary-fixed": "#ffd8e6",
+                "secondary-fixed": "#5ffdc1",
+                "secondary-container": "#00c991",
+                "on-tertiary-fixed": "#0b2006",
+                "on-primary": "#482535",
+                "background": "#141315",
+                "on-tertiary-fixed-variant": "#364d2e",
+                "obsidian-rose-bg": "#0B0A0C",
+                "emerald-eclipse-bg": "#060B08",
+                "obsidian-rose-accent-strong": "#D98FAA",
+                "tertiary-fixed": "#cfebc1",
+                "surface-variant": "#363436",
+                "surface-dim": "#141315",
+                "on-primary-fixed-variant": "#623b4c",
+                "surface-container-high": "#2b292c",
+                "inverse-primary": "#7c5264",
+                "outline-variant": "#4f4448",
+                "obsidian-rose-surface": "#17141A",
+                "tertiary": "#cbe6bd",
+                "surface-container-lowest": "#0f0e10",
+                "on-secondary-fixed": "#002115",
+                "surface-container": "#201f21",
+                "primary-container": "#e8b4c8",
+                "on-primary-fixed": "#301120",
+                "on-error-container": "#ffdad6",
+                "tertiary-fixed-dim": "#b3cea6",
+                "on-tertiary": "#203619",
+                "inverse-surface": "#e6e1e4",
+                "inverse-on-surface": "#313032",
+                "on-tertiary-container": "#3e5636",
+                "obsidian-rose-surface-alt": "#1F1A21",
+                "emerald-eclipse-accent-strong": "#1FB582",
+                "surface-tint": "#edb8cc",
+                "divider": "rgba(255,255,255,0.08)",
+                "surface-container-low": "#1c1b1d",
+                "on-secondary-fixed-variant": "#005139",
+                "surface": "#141315"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "vibe-gap": "8px",
+                "card-padding": "24px",
+                "stack-overlap": "-12px",
+                "header-gap": "28px"
+        },
+        "fontFamily": {
+                "body": [
+                        "Inter"
+                ],
+                "title": [
+                        "Inter"
+                ],
+                "caption": [
+                        "Inter"
+                ],
+                "numeral": [
+                        "Inter"
+                ],
+                "display": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "body": [
+                        "15px",
+                        {
+                                "lineHeight": "22px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "title": [
+                        "22px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "caption": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "numeral": [
+                        "28px",
+                        {
+                                "lineHeight": "32px",
+                                "letterSpacing": "0px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display": [
+                        "34px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0B0A0C; color: #F5F0F0; -webkit-font-smoothing: antialiased; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .layer-shadow { box-shadow: 0 4px 16px rgba(0,0,0,0.24); }
+        .deep-shadow { box-shadow: 0 12px 24px rgba(0,0,0,0.5); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-[#0B0A0C] text-text-primary h-screen w-full overflow-hidden flex flex-col relative max-w-[390px] mx-auto border-x border-divider shadow-2xl">
+<!-- Top App Bar -->
+<header class="flex justify-between items-center px-6 h-16 w-full bg-[#0B0A0C] sticky top-0 z-40">
+<div class="flex items-center space-x-2 bg-[#1F1A21] px-3 py-1.5 rounded-full">
+<svg class="w-4 h-4 text-[#E8B4C8]" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="text-caption font-bold text-[#E8B4C8]">14</span>
+</div>
+<h1 class="text-[15px] font-semibold tracking-[2px] text-text-primary uppercase">TESSERA</h1>
+<div class="text-[12px] font-mono text-[#B8AEB2]">
+            72° Dry · Abuja
+        </div>
+</header>
+<!-- Vibe Selector -->
+<div class="w-full px-4 py-2 flex items-center space-x-vibe-gap overflow-x-auto hide-scrollbar shrink-0">
+<button class="px-5 py-2 rounded-lg bg-[#E8B4C8] text-[#0B0A0C] text-caption font-bold whitespace-nowrap transition-transform active:scale-95">Drippy</button>
+<button class="px-5 py-2 rounded-lg bg-[#1F1A21] border border-divider text-text-secondary text-caption whitespace-nowrap hover:bg-surface-variant transition-colors active:scale-95">Attractive</button>
+<button class="px-5 py-2 rounded-lg bg-[#1F1A21] border border-divider text-text-secondary text-caption whitespace-nowrap hover:bg-surface-variant transition-colors active:scale-95">Serious</button>
+<button class="px-5 py-2 rounded-lg bg-[#1F1A21] border border-divider text-text-secondary text-caption whitespace-nowrap hover:bg-surface-variant transition-colors active:scale-95">Normal</button>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-4 pb-36 hide-scrollbar flex flex-col space-y-6 mt-4">
+<!-- Hero Garment Container -->
+<div class="w-full bg-[#17141A] rounded-[28px] p-[20px] flex flex-col items-center layer-shadow border border-divider relative">
+<!-- Asset Box (Component C1) -->
+<div class="w-full h-[210px] bg-[#0B0A0C] rounded-[20px] flex items-center justify-center relative overflow-hidden deep-shadow mb-6">
+<img class="object-contain h-full w-full scale-110" data-alt="A highly detailed, ultra-realistic studio photograph of relaxed wide-fit trousers in a charcoal grey color. The garment is perfectly lit on a pure black background, showcasing the texture of the fabric, the crisp folds, and modern minimalist aesthetic. High fashion lighting, sharp focus, 8k resolution, maintaining a moody, premium tech-apparel vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAX0WglKRcMqGbe8XYf6yU1oQ9gXf2qRFjLyKZZaNYMDMlDxWnHiTmv6F0IMJjOucyggbsFcjy_1L7lczcqFikwmkJYqzQQQO6RjXS97ETMavY313ww0OOD8mFWEDFg9GBOFUKqP2mS432_5oM_1ZHmk6cQvJpPGuEUXNszbIQvMA3iKhW6MZK6jdRZpoBQCGi6Eeig75uQ8tykCd9XETfUPVD0cTvNAe0nviXIN7W7ODXMIx4NnEa"/>
+</div>
+<!-- Metadata outside image box -->
+<div class="flex flex-col items-center space-y-2 w-full">
+<div class="bg-[#1F1A21] px-3 py-1 rounded-full text-[11px] font-mono tracking-widest text-[#E8B4C8] uppercase mb-1">WHOLE FIT</div>
+<h2 class="text-[18px] font-semibold text-text-primary text-center leading-tight">Relaxed Boxy Tee &amp; Wide Fit Trousers</h2>
+<p class="text-[13px] text-[#B8AEB2]">Paired with Salomon XT-6 (White/Silver)</p>
+<div class="flex space-x-1.5 mt-4">
+<div class="w-4 h-1.5 rounded-full bg-[#E8B4C8]"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-divider"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-divider"></div>
+<div class="w-1.5 h-1.5 rounded-full bg-divider"></div>
+</div>
+</div>
+</div>
+<!-- Hair Styling Slot -->
+<div class="w-full bg-[#1F1A21] rounded-[16px] p-4 flex justify-between items-center border border-divider cursor-pointer active:scale-95 transition-transform">
+<div class="flex flex-col">
+<div class="flex items-center space-x-2 text-text-secondary text-[11px] uppercase tracking-wider mb-1">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span>Hair Match</span>
+</div>
+<div class="text-[13px] text-text-primary">Today's styling: half up, low and loose</div>
+</div>
+<svg class="w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<!-- Living Caption Box (Prompt Engine) -->
+<div class="w-full bg-[#1F1A21] rounded-[16px] p-4 border border-divider flex items-center justify-between">
+<div class="flex items-center space-x-3 text-text-secondary">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="text-[14px]">Ask Tessera to change something</span>
+</div>
+<button class="flex items-center space-x-1.5 px-3 py-1.5 rounded-full bg-[#17141A] text-[#E8B4C8] text-[12px] font-medium active:scale-95 transition-transform border border-divider">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span>Adjust</span>
+</button>
+</div>
+</main>
+<!-- Floating Action Button Area -->
+<div class="fixed bottom-24 left-0 w-full px-6 flex justify-center z-40 pointer-events-none">
+<button class="pointer-events-auto w-full max-w-[342px] h-14 rounded-full bg-gradient-to-r from-[#E8B4C8] to-[#D98FAA] text-[#0B0A0C] font-bold text-[15px] tracking-wide shadow-[0_8px_32px_rgba(232,180,200,0.3)] flex items-center justify-center space-x-2 active:scale-95 transition-transform">
+<span>LOCK IT IN</span>
+</button>
+</div>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-32px)] max-w-[358px] flex justify-around items-center px-4 bg-[#17141A] border border-divider shadow-2xl z-50 h-16 rounded-full md:hidden">
+<button class="flex flex-col items-center justify-center w-14 h-12 text-[#E8B4C8] active:scale-95 transition-transform">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="font-caption text-[10px] mt-0.5">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center w-14 h-12 text-[#B8AEB2] hover:text-text-primary transition-colors active:scale-95">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="font-caption text-[10px] mt-0.5">Closet</span>
+</button>
+<button class="flex flex-col items-center justify-center w-14 h-12 text-[#B8AEB2] hover:text-text-primary transition-colors active:scale-95">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="font-caption text-[10px] mt-0.5">Archive</span>
+</button>
+<button class="flex flex-col items-center justify-center w-14 h-12 text-[#B8AEB2] hover:text-text-primary transition-colors active:scale-95">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1015 0 7.5 7.5 0 00-15 0zm7.5-3v6m-3-3h6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="font-caption text-[10px] mt-0.5">Settings</span>
+</button>
+</nav>
+</body></html>

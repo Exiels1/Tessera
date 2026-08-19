@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Hair Inventory &amp; Discovery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "obsidian-rose-surface": "#17141A",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "primary-container": "#e8b4c8", // accent #E8B4C8
+                        "text-primary": "#F5F0F0",
+                        "text-secondary": "#B8AEB2",
+                        "divider": "rgba(255,255,255,0.08)",
+                    },
+                    fontFamily: {
+                        "sans": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"],
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.obsidian-rose-bg');
+            color: theme('colors.text-primary');
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .hair-image {
+            filter: drop-shadow(0 12px 24px rgba(0,0,0,0.5));
+        }
+    </style>
+</head>
+<body class="pb-32 relative min-h-screen bg-obsidian-rose-bg">
+<!-- Header -->
+<header class="flex justify-between items-center px-7 py-4 w-full sticky top-0 bg-obsidian-rose-bg/80 backdrop-blur-md z-40 border-b border-divider">
+<div class="w-6 h-6"></div> <!-- Spacer for centering -->
+<h1 class="text-[22px] font-bold tracking-tight text-text-primary">Closet</h1>
+<button class="w-6 h-6 flex items-center justify-center text-text-primary">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="11" cy="11" r="8"></circle>
+<line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+</svg>
+</button>
+</header>
+<!-- View Switcher -->
+<div class="px-6 py-6">
+<div class="flex bg-obsidian-rose-surface p-1 rounded-full border border-divider">
+<button class="flex-1 py-2 text-sm font-medium text-text-secondary rounded-full transition-colors">
+                Wardrobe
+            </button>
+<button class="flex-1 py-2 text-sm font-medium bg-primary-container text-obsidian-rose-bg rounded-full transition-colors shadow-sm">
+                Hair
+            </button>
+</div>
+</div>
+<!-- Section 1: Previously Barbered -->
+<section class="mb-10 px-6">
+<h2 class="font-mono text-[11px] uppercase tracking-widest text-text-secondary mb-4">Previously Barbered</h2>
+<div class="grid grid-cols-2 gap-4">
+<!-- Active Card -->
+<div class="relative aspect-[4/5] bg-obsidian-rose-surface rounded-[18px] border-2 border-primary-container overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian-rose-bg/80 via-transparent to-transparent z-10"></div>
+<img alt="" class="w-full h-full object-cover object-center hair-image z-0 absolute" src="https://lh3.googleusercontent.com/aida/AP1WRLuY5ktm08511DMiomUhIIieubpQN1peawabgHcLlx-OlG6XdZ1QegojYPRIsC_ujYqNSKV1t38U6_LUZAPrk9fY4PaTkwNADIpNQD54L75HvluAmZdu6he0Zg8dSi89Rct0mZPeVo5bOVOFxwwVjiOsoNvgPtivfJCVwOZzeCOXkbfPhrnExJQPZXuy884hy0k51i_sR_sh3kk7BFWu-TJVpbwxu9KGufAMQwirJz-hx6gGATDj2S4HL-s"/>
+<div class="absolute bottom-4 left-4 z-20">
+<span class="font-mono text-[9px] uppercase tracking-wider bg-primary-container text-obsidian-rose-bg px-2 py-1 rounded-sm font-bold">Active</span>
+</div>
+</div>
+<!-- Historical Card -->
+<div class="relative aspect-[4/5] bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian-rose-bg/60 via-transparent to-transparent z-10"></div>
+<img alt="" class="w-full h-full object-cover object-center hair-image z-0 absolute opacity-80" src="https://lh3.googleusercontent.com/aida/AP1WRLstub1GnwRYweIrwpof7j5QZcCohpYLFQaaStAC73k12ILhulTYKTCKEU2BnugvY5yziw37ZyoArxc0rJOmi2JebyLxdA4y3Pvntby29JyyZxT61IhBLFRo5yFWTfOWgirtA7frv2UMswY9ZLr_MD-V9Ry7CzGJhiWIczfrxJXtLRETg8-9TiyhKqW-qL9-VhzUxNniC1dE9tbvzS5WHZCl3n3SZjWM-oqIrS_Als-TnX1I_PNUYTQti-w"/>
+<div class="absolute bottom-4 left-4 z-20">
+<span class="font-mono text-[9px] uppercase tracking-wider bg-obsidian-rose-surface-alt border border-divider text-text-secondary px-2 py-1 rounded-sm">May '24</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Favourites -->
+<section class="mb-10 px-6">
+<h2 class="font-mono text-[11px] uppercase tracking-widest text-text-secondary mb-4">Favourites</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="relative aspect-square bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden">
+<img alt="" class="w-full h-full object-cover object-center hair-image absolute" src="https://lh3.googleusercontent.com/aida/AP1WRLvcJL3cLnsZBauHWhqJEcRAlbeSt7lyYt2LgXvagZvfMr9y49dcfA4Dgw5BqTgzFEmlznxE_-a7PdzNN2pZJusMPIOoHRMJyqw46bGtUMiqDEB_y78UYtJ3hVcwleNVaf_FYznE-5GBDMPD0DpZJWmHoocFeDXVa-zxLuOO24kj29sg8lbTKEvmNEZGnW6lc76UWfnjQfoyr3XvYK9H-iKGTC-XJ76fV6nAA557aDGAJo77mEiJunFEnII"/>
+<button class="absolute top-3 right-3 z-20">
+<svg fill="#E8B4C8" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+</svg>
+</button>
+</div>
+<div class="relative aspect-square bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden">
+<img alt="" class="w-full h-full object-cover object-center hair-image absolute" src="https://lh3.googleusercontent.com/aida/AP1WRLuJYQIueRv5p0cRnHtwkFd4SLFOnAqwGs8InrZXo-nSkgYIRNkpyHXi9wf2bL6SvrhLhJxTPgcqXFW6B9fsPzeNcYZSdoj7bKw1hjILw2BlzweQ17D3wcDCLV1h65UaLoqieW2jWucyqMjj5FV7pRmAUrrQsMfKeLegEVeYhJe0c-NClRSjMIip0kCqeuQtYOVX_dyjQb4AupJy7sAq8UKmAREI-iUGTKRMd517MiHBN9QHveeX4diqLw"/>
+<button class="absolute top-3 right-3 z-20">
+<svg fill="#E8B4C8" height="20" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+</svg>
+</button>
+</div>
+</div>
+</section>
+<!-- Section 3: For Your Head Shape -->
+<section class="px-6 mb-10">
+<h2 class="font-mono text-[11px] uppercase tracking-widest text-text-secondary mb-4 flex justify-between items-center">
+            For Your Head Shape
+            <span class="text-primary-container normal-case font-sans text-xs">Based on Face ID</span>
+</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="relative aspect-square bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden flex items-center justify-center p-2">
+<img alt="" class="w-full h-full object-contain hair-image" src="https://lh3.googleusercontent.com/aida/AP1WRLu5NCH1UjamYgYYpIuMZiGHiqqqxYk__L4NzoILUYk7thQELyQy_1ys3xEW1G3xjSRXrcKxv9dr7CJ28uzMRwRlrM0RCz_U-dvMlSH629HcxluyR4tMtIAMMWpgjlsQEUNkvln5d8DR533qda25eA8edyCOZXnPJPxTUJJXzFSRw6r1MCyjUFwrulv-KmUjI_tSXqC3CJXr3EoQ4UnT9Z7zJJblkz_VIORu01Fs6wGA1vyZmUhrzb-ZOA"/>
+</div>
+<div class="relative aspect-square bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden flex items-center justify-center p-2">
+<img alt="" class="w-full h-full object-contain hair-image" src="https://lh3.googleusercontent.com/aida/AP1WRLt_caR34DjfLwwdO4HkIPJxqN2zeXEbRk4iytotLPhKvypgbUAwdSX2H-NZ1QRM2m6UG50VDihH5990MBqLfTvJHbrAoV56OkAxAmS1m2Ka6AyfS6wLwOLQpnZkmilF05vdUDcO8Q6UCivLbBFwNwv38pTza-9rWgmnBo_9rwaL24dGZ26dnk8FCKhrzUGWIptgFeSljRhEwHY9mHYF6pjTSshgDz6AcrWAx06Y7d0NWnsj50hCx_17ZD4"/>
+</div>
+<div class="relative aspect-square bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden flex items-center justify-center p-2">
+<img alt="" class="w-full h-full object-contain hair-image" src="https://lh3.googleusercontent.com/aida/AP1WRLvcJL3cLnsZBauHWhqJEcRAlbeSt7lyYt2LgXvagZvfMr9y49dcfA4Dgw5BqTgzFEmlznxE_-a7PdzNN2pZJusMPIOoHRMJyqw46bGtUMiqDEB_y78UYtJ3hVcwleNVaf_FYznE-5GBDMPD0DpZJWmHoocFeDXVa-zxLuOO24kj29sg8lbTKEvmNEZGnW6lc76UWfnjQfoyr3XvYK9H-iKGTC-XJ76fV6nAA557aDGAJo77mEiJunFEnII"/>
+</div>
+<div class="relative aspect-square bg-obsidian-rose-surface rounded-[18px] border border-divider overflow-hidden flex items-center justify-center p-2">
+<img alt="" class="w-full h-full object-contain hair-image" src="https://lh3.googleusercontent.com/aida/AP1WRLuJYQIueRv5p0cRnHtwkFd4SLFOnAqwGs8InrZXo-nSkgYIRNkpyHXi9wf2bL6SvrhLhJxTPgcqXFW6B9fsPzeNcYZSdoj7bKw1hjILw2BlzweQ17D3wcDCLV1h65UaLoqieW2jWucyqMjj5FV7pRmAUrrQsMfKeLegEVeYhJe0c-NClRSjMIip0kCqeuQtYOVX_dyjQb4AupJy7sAq8UKmAREI-iUGTKRMd517MiHBN9QHveeX4diqLw"/>
+</div>
+</div>
+</section>
+<!-- Navigation Pill -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-obsidian-rose-surface/90 backdrop-blur-xl border border-divider px-2 py-2 rounded-full shadow-[0_8px_32px_rgba(0,0,0,0.5)] z-50 flex items-center gap-2">
+<button class="flex items-center justify-center w-12 h-12 rounded-full text-text-secondary hover:text-text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+</button>
+<!-- Active Tab -->
+<button class="flex items-center justify-center w-12 h-12 rounded-full bg-primary-container text-obsidian-rose-bg shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">checkroom</span>
+</button>
+<button class="flex items-center justify-center w-12 h-12 rounded-full text-text-secondary hover:text-text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">inventory_2</span>
+</button>
+<button class="flex items-center justify-center w-12 h-12 rounded-full text-text-secondary hover:text-text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+</button>
+</nav>
+</body></html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - Home Hub Empty State</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-high": "#2b292c",
+                        "surface": "#141315",
+                        "tertiary": "#cbe6bd",
+                        "surface-container-highest": "#363436",
+                        "inverse-primary": "#7c5264",
+                        "outline-variant": "#4f4448",
+                        "surface-tint": "#edb8cc",
+                        "tertiary-container": "#afcaa2",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "emerald-eclipse-surface": "#101815",
+                        "text-primary": "#F5F0F0",
+                        "primary-fixed-dim": "#edb8cc",
+                        "on-secondary-fixed-variant": "#005139",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "error-container": "#93000a",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "emerald-eclipse-bg": "#060B08",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "primary-container": "#e8b4c8",
+                        "surface-bright": "#3a383b",
+                        "surface-container-lowest": "#0f0e10",
+                        "text-secondary": "#B8AEB2",
+                        "on-surface-variant": "#d3c2c7",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "on-secondary-fixed": "#002115",
+                        "surface-variant": "#363436",
+                        "primary-fixed": "#ffd8e6",
+                        "secondary-fixed": "#5ffdc1",
+                        "tertiary-fixed": "#cfebc1",
+                        "on-primary": "#482535",
+                        "error": "#ffb4ab",
+                        "inverse-surface": "#e6e1e4",
+                        "surface-container": "#201f21",
+                        "on-primary-container": "#6b4455",
+                        "on-error-container": "#ffdad6",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "on-error": "#690005",
+                        "on-tertiary": "#203619",
+                        "on-secondary-container": "#004e36",
+                        "background": "#141315",
+                        "primary": "#ffd2e2",
+                        "on-background": "#e6e1e4",
+                        "surface-container-low": "#1c1b1d",
+                        "on-surface": "#e6e1e4",
+                        "on-tertiary-fixed": "#0b2006",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "obsidian-rose-surface": "#17141A",
+                        "inverse-on-surface": "#313032",
+                        "on-primary-fixed": "#301120",
+                        "secondary": "#41e5ab",
+                        "outline": "#9c8d91",
+                        "surface-dim": "#141315",
+                        "secondary-container": "#00c991",
+                        "on-tertiary-container": "#3e5636",
+                        "on-secondary": "#003826"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "header-gap": "28px",
+                        "stack-overlap": "-12px",
+                        "vibe-gap": "8px",
+                        "card-padding": "24px"
+                    },
+                    fontFamily: {
+                        "body": ["Inter", "sans-serif"],
+                        "title": ["Inter", "sans-serif"],
+                        "caption": ["Inter", "sans-serif"],
+                        "numeral": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["Space Mono", "monospace"]
+                    },
+                    fontSize: {
+                        "body": ["15px", { lineHeight: "22px", fontWeight: "400" }],
+                        "title": ["22px", { lineHeight: "28px", fontWeight: "500" }],
+                        "caption": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+                        "numeral": ["28px", { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" }],
+                        "display": ["34px", { lineHeight: "40px", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .layout-grid {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            height: 100vh;
+            max-height: 844px;
+            padding: 12px 16px;
+            gap: 12px;
+            background: #0B0A0C;
+            overflow: hidden;
+            margin: 0 auto;
+            max-width: 428px; /* Restrict to mobile width for preview */
+        }
+        
+        .dashed-canvas {
+            flex: 1 1 auto;
+            background: #120F15;
+            border: 2px dashed rgba(255,255,255,0.22);
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .cta-gradient {
+            background: linear-gradient(90deg, #E8B4C8 0%, #D98FAA 100%);
+        }
+        
+        .cta-gradient:active {
+            transform: scale(0.98);
+        }
+        
+        /* Custom thin monospaced sizes */
+        .text-micro-mono { font-family: 'Space Mono', monospace; font-size: 11px; }
+        .text-sm-mono-bold { font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black text-text-primary font-body antialiased flex justify-center items-center h-screen w-screen m-0 p-0 overflow-hidden">
+<div class="layout-grid w-full relative">
+<!-- Row 1: Header (TopAppBar equivalent for this specific layout) -->
+<header class="w-full flex justify-between items-center h-8 bg-obsidian-rose-bg">
+<h1 class="text-sm-mono-bold text-text-primary uppercase m-0 leading-none">Tessera</h1>
+<div class="flex items-center gap-1.5 text-text-secondary opacity-80">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<span class="text-micro-mono tracking-wide">72° · Abuja</span>
+</div>
+</header>
+<!-- Row 2: Hero Empty Card -->
+<main class="w-full h-full bg-obsidian-rose-surface rounded-[32px] p-card-padding pb-5 flex flex-col justify-between shadow-[0_4px_16px_rgba(0,0,0,0.24)]">
+<div class="dashed-canvas flex flex-col gap-6 relative overflow-hidden transition-colors hover:border-obsidian-rose-accent-strong/40">
+<!-- Subtle gradient glow behind the icon -->
+<div class="absolute w-32 h-32 bg-primary-container/10 blur-2xl rounded-full"></div>
+<span class="material-symbols-outlined text-[64px] text-[#524B5A] relative z-10" style="font-variation-settings: 'FILL' 0;">checkroom</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2 mb-6">
+<h2 class="font-body text-[20px] font-bold text-text-primary m-0 leading-tight">Your closet's still filling in</h2>
+<p class="font-body text-[13.5px] text-[#8F8993] m-0 max-w-[270px] leading-relaxed">Add 2 more items and Tessera can start building your first fit.</p>
+</div>
+<button class="cta-gradient w-full h-[56px] rounded-full flex items-center justify-center text-[#3A1420] font-body text-[16px] font-bold shadow-[0_8px_32px_rgba(217,143,170,0.15)] transition-all duration-200">
+                + Add an item
+            </button>
+</main>
+<!-- Row 3: Bottom Navigation (BottomNavBar Component translated) -->
+<nav class="w-full h-12 flex justify-around items-center px-2 relative z-50">
+<!-- Home (Active) -->
+<button class="flex flex-col items-center justify-center text-primary-container p-2 transition-transform active:scale-90">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">home_app_logo</span>
+</button>
+<!-- Closet (Inactive) -->
+<button class="flex flex-col items-center justify-center text-[#5A555F] p-2 hover:text-text-secondary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">checkroom</span>
+</button>
+<!-- Calendar/Wildcard (Inactive) -->
+<button class="flex flex-col items-center justify-center text-[#5A555F] p-2 hover:text-text-secondary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">auto_awesome</span>
+</button>
+<!-- Profile/Settings (Inactive) -->
+<button class="flex flex-col items-center justify-center text-[#5A555F] p-2 hover:text-text-secondary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</nav>
+</div>
+</body></html>

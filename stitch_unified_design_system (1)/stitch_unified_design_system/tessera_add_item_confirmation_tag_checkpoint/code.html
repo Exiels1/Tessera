@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - Add Item Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#3a383b",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-lowest": "#0f0e10",
+                      "on-tertiary-fixed-variant": "#364d2e",
+                      "obsidian-rose-bg": "#0B0A0C",
+                      "emerald-eclipse-bg": "#060B08",
+                      "primary-fixed": "#ffd8e6",
+                      "primary": "#ffd2e2",
+                      "surface-tint": "#edb8cc",
+                      "surface-container": "#201f21",
+                      "on-tertiary-fixed": "#0b2006",
+                      "on-surface-variant": "#d3c2c7",
+                      "inverse-surface": "#e6e1e4",
+                      "surface": "#141315",
+                      "primary-fixed-dim": "#edb8cc",
+                      "tertiary": "#cbe6bd",
+                      "on-error": "#690005",
+                      "surface-container-high": "#2b292c",
+                      "surface-variant": "#363436",
+                      "secondary-fixed": "#5ffdc1",
+                      "on-background": "#e6e1e4",
+                      "obsidian-rose-accent-strong": "#D98FAA",
+                      "on-tertiary-container": "#3e5636",
+                      "emerald-eclipse-surface": "#101815",
+                      "secondary-fixed-dim": "#39e0a6",
+                      "secondary": "#41e5ab",
+                      "emerald-eclipse-surface-alt": "#16211C",
+                      "on-secondary-fixed-variant": "#005139",
+                      "obsidian-rose-surface-alt": "#1F1A21",
+                      "on-tertiary": "#203619",
+                      "divider": "rgba(255,255,255,0.08)",
+                      "inverse-primary": "#7c5264",
+                      "text-primary": "#F5F0F0",
+                      "on-primary-container": "#6b4455",
+                      "tertiary-fixed-dim": "#b3cea6",
+                      "error": "#ffb4ab",
+                      "surface-container-low": "#1c1b1d",
+                      "on-secondary-fixed": "#002115",
+                      "text-secondary": "#B8AEB2",
+                      "secondary-container": "#00c991",
+                      "primary-container": "#e8b4c8",
+                      "outline": "#9c8d91",
+                      "inverse-on-surface": "#313032",
+                      "on-surface": "#e6e1e4",
+                      "background": "#141315",
+                      "emerald-eclipse-accent-strong": "#1FB582",
+                      "on-primary": "#482535",
+                      "tertiary-fixed": "#cfebc1",
+                      "tertiary-container": "#afcaa2",
+                      "surface-container-highest": "#363436",
+                      "outline-variant": "#4f4448",
+                      "surface-dim": "#141315",
+                      "error-container": "#93000a",
+                      "on-primary-fixed-variant": "#623b4c",
+                      "on-secondary": "#003826",
+                      "on-primary-fixed": "#301120",
+                      "on-secondary-container": "#004e36",
+                      "obsidian-rose-surface": "#17141A"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "vibe-gap": "8px",
+                      "header-gap": "28px",
+                      "stack-overlap": "-12px",
+                      "card-padding": "24px"
+              },
+              "fontFamily": {
+                      "title": [
+                              "Inter"
+                      ],
+                      "numeral": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "caption": [
+                              "Inter"
+                      ],
+                      "body": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "title": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "numeral": [
+                              "28px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "0px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display": [
+                              "34px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "caption": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body": [
+                              "15px",
+                              {
+                                      "lineHeight": "22px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .glow-bg {
+            background-image: radial-gradient(circle at 50% 10%, #221820 0%, #0B0A0C 70%);
+        }
+        .monospaced {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-obsidian-rose-bg glow-bg text-text-primary min-h-screen flex flex-col items-center justify-start pb-24 overflow-x-hidden antialiased">
+<!-- Header -->
+<header class="w-full h-[44px] flex justify-between items-center px-[20px] pt-[12px] sticky top-0 z-10">
+<button class="flex items-center gap-1 bg-obsidian-rose-surface border border-divider rounded-full px-3 py-1.5 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-text-secondary text-sm">arrow_back</span>
+<span class="text-[12px] font-medium text-text-secondary">Retake</span>
+</button>
+<div class="absolute left-1/2 -translate-x-1/2">
+<span class="monospaced uppercase text-[12px] font-semibold tracking-[0.8px] text-text-primary">REVIEW PIECE</span>
+</div>
+<div class="w-20"></div> <!-- Spacer -->
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-md px-5 pt-6 flex flex-col gap-6 w-full">
+<!-- Main Preview -->
+<div class="relative w-full h-[320px] bg-obsidian-rose-surface-alt rounded-[20px] border border-divider flex items-center justify-center p-6 shadow-lg">
+<div class="absolute top-4 right-4 bg-[#1b3d32] border border-[#2ED9A0]/20 rounded-full px-2 py-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[#2ED9A0] text-[12px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="monospaced text-[10px] text-[#2ED9A0]">Cutout Clean</span>
+</div>
+<!-- Isolated image -->
+<img class="w-full h-full object-contain drop-shadow-2xl opacity-90 transition-opacity hover:opacity-100" data-alt="A detailed, perfectly isolated charcoal tailored blazer on a clean, deep dark background. The blazer is modern, high-end, with subtle textures visible. The lighting is soft and even, highlighting the structure of the garment without harsh shadows, fitting a modern minimalist app aesthetic in dark mode." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBag4LQI2eVlQlb_YMDXp-NzZuVLwe3juFyqYR8mfYAHNi-aCqZPuZAxUvMrbv91-g-TnMG96dMhGoBx_oGx6FiCGaWgN1tYuQRVptX_UpFqZ9ntRSaQs461eP4pa09MrnZHtWi16_P6zAjwUhHBjw-_yEFyFpBy-_CQg8LhmOuouRHYsyjff7RIOPtIuQO2ffDYHGM50a9za8pvx19CRlac7dQP199b1gQsEeDi-O6P2qLaDwaEKaM"/>
+</div>
+<!-- Metadata Block -->
+<div class="flex flex-col gap-3 w-full">
+<!-- Item Name Field -->
+<div class="bg-obsidian-rose-surface rounded-[14px] p-4 flex justify-between items-center border border-transparent focus-within:border-primary-container transition-colors">
+<div class="flex flex-col gap-1">
+<span class="monospaced text-[9px] text-[#8F8993] uppercase">ITEM NAME</span>
+<input class="bg-transparent border-none p-0 text-[14px] font-bold text-text-primary focus:ring-0 outline-none w-full placeholder:text-text-secondary" type="text" value="Charcoal Tailored Blazer"/>
+</div>
+<button class="text-text-secondary hover:text-text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+<!-- Category & Vibe Row -->
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-obsidian-rose-surface rounded-[12px] p-3 flex justify-between items-center border border-divider hover:bg-surface-variant transition-colors cursor-pointer active:scale-95">
+<div class="flex flex-col gap-0.5">
+<span class="monospaced text-[9px] text-[#8F8993] uppercase">CATEGORY</span>
+<span class="text-[13px] font-semibold text-text-primary">Outerwear</span>
+</div>
+<span class="material-symbols-outlined text-text-secondary text-[16px]">expand_more</span>
+</div>
+<div class="bg-obsidian-rose-surface rounded-[12px] p-3 flex justify-between items-center border border-divider hover:bg-surface-variant transition-colors cursor-pointer active:scale-95">
+<div class="flex flex-col gap-0.5">
+<span class="monospaced text-[9px] text-[#8F8993] uppercase">VIBE MATCH</span>
+<span class="text-[13px] font-semibold text-text-primary">Serious</span>
+</div>
+<span class="material-symbols-outlined text-text-secondary text-[16px]">expand_more</span>
+</div>
+</div>
+</div>
+</main>
+<!-- CTA -->
+<div class="fixed bottom-6 left-0 w-full px-5 flex justify-center z-50">
+<button class="w-full max-w-md h-[54px] bg-primary-container rounded-full flex items-center justify-center shadow-[0_8px_32px_rgba(0,0,0,0.32)] active:scale-98 transition-transform duration-100">
+<span class="text-[14px] font-bold text-obsidian-rose-bg uppercase tracking-wide">SAVE TO CLOSET</span>
+</button>
+</div>
+</body></html>

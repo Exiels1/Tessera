@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Tessera - Hair Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              body: ["Inter"],
+              title: ["Inter"],
+              display: ["Inter"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              "obsidian-rose-bg": "#0B0A0C",
+              "obsidian-rose-surface": "#17141A",
+              "obsidian-rose-surface-alt": "#1F1A21",
+              "primary-container": "#e8b4c8",
+              "obsidian-rose-accent-strong": "#D98FAA",
+              "divider": "rgba(255,255,255,0.08)",
+              "text-primary": "#F5F0F0",
+              "text-secondary": "#8F8993",
+              "on-primary-container": "#3A1420",
+              "surface-dim": "#120F15",
+              "surface-active": "#221B26"
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 20%, #221820 0%, #0B0A0C 70%);
+            color: #F5F0F0;
+        }
+        #app-root {
+            display: grid;
+            grid-template-rows: 64px 1fr auto;
+            height: 100vh;
+            width: 100%;
+            max-width: 390px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .sprite-mask {
+            width: 60px;
+            height: 70px;
+            overflow: hidden;
+            position: relative;
+            margin: 0 auto;
+        }
+        .sprite-mask img {
+            position: absolute;
+            width: 300%;
+            max-width: none;
+            filter: brightness(0) invert(1);
+        }
+        /* Colorizing the active sprite */
+        .tile-active .sprite-mask img {
+            /* Approximate #E8B4C8 via filter */
+            filter: brightness(0) saturate(100%) invert(84%) sepia(12%) saturate(926%) hue-rotate(299deg) brightness(97%) contrast(93%);
+        }
+
+        /* Sprite positioning (3x2 grid of the 1024x1024 image) */
+        .shape-oval img { top: -5%; left: -8%; }
+        .shape-round img { top: -5%; left: -42%; }
+        .shape-square img { top: -5%; left: -75%; }
+        .shape-heart img { top: -38%; left: -8%; }
+        .shape-diamond img { top: -38%; left: -42%; }
+        .shape-oblong img { top: -38%; left: -75%; }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="antialiased font-body selection:bg-primary-container selection:text-on-primary-container">
+<div class="shadow-2xl" id="app-root">
+<!-- Header -->
+<header class="w-full flex justify-between items-center px-6 h-16 z-50">
+<button class="text-text-primary hover:opacity-80 transition-opacity">
+<i class="ti ti-arrow-left text-xl"></i>
+</button>
+<h1 class="font-mono text-[12px] font-bold text-text-secondary tracking-[2px]">HAIR SETUP</h1>
+<span class="font-mono text-[10px] font-bold text-primary-container">STEP 1 OF 3</span>
+</header>
+<!-- Main Card -->
+<main class="flex flex-col mx-4 bg-obsidian-rose-surface rounded-[32px] border border-divider overflow-hidden flex-1 mb-6 relative">
+<div class="flex-1 overflow-y-auto p-6 flex flex-col gap-6">
+<!-- Header Stack -->
+<div class="flex flex-col gap-2 text-center">
+<h2 class="text-[20px] font-bold text-text-primary leading-tight">Which shape fits you best?</h2>
+<p class="text-[12.5px] text-text-secondary leading-relaxed">Compare your forehead, cheekbones, and jaw — whichever's widest is your best clue.</p>
+</div>
+<!-- Help Trigger -->
+<button class="w-full bg-obsidian-rose-surface-alt rounded-[12px] p-3 flex items-center justify-center gap-2 hover:bg-white/5 transition-colors">
+<i class="ti ti-help-circle text-primary-container text-[18px]"></i>
+<span class="text-[12px] text-text-primary">Not sure? Tap for a 10-second check</span>
+</button>
+<!-- Shape Selection Grid -->
+<div class="grid grid-cols-2 gap-4 mt-2">
+<!-- Oval (Active) -->
+<button class="tile-active relative flex flex-col items-center justify-center p-4 rounded-[16px] border-[2px] border-primary-container bg-surface-active transition-all">
+<div class="h-20 flex items-center justify-center mb-2">
+<div class="sprite-mask shape-oval">
+<img alt="Oval" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCWOnCNe5Rs_WhwE_RfbtIe5Swol9Z50Ah0C9LlphzWqe_iVqHo9EFKmcFgrZan0rmeXJOyRZqFwPzOsvJlDQQEw0ZGx1HvAXeJGjCsn9KsXa6Gn6Apt8_B-O-w6KQPo0coL_i7FLHVLZE3NTpU1OW00Tka3Of71cGapHl_CjdNE8pl4vbWfJUk7C6-BfiRfVUfVkeatPAqC6l8bshKeYDkCjrr7KvWuNXFfwgkk7d2gI1Ptz0w2cQ"/>
+</div>
+</div>
+<span class="text-[14px] text-text-primary font-medium">Oval</span>
+<span class="text-[11px] text-primary-container mt-1">Widest at cheeks</span>
+<div class="absolute top-2 right-2 w-5 h-5 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+<i class="ti ti-check text-[12px]"></i>
+</div>
+</button>
+<!-- Round -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[#ffffff26] bg-surface-dim hover:bg-white/5 transition-colors">
+<div class="h-20 flex items-center justify-center mb-2">
+<div class="sprite-mask shape-round">
+<img alt="Round" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCWOnCNe5Rs_WhwE_RfbtIe5Swol9Z50Ah0C9LlphzWqe_iVqHo9EFKmcFgrZan0rmeXJOyRZqFwPzOsvJlDQQEw0ZGx1HvAXeJGjCsn9KsXa6Gn6Apt8_B-O-w6KQPo0coL_i7FLHVLZE3NTpU1OW00Tka3Of71cGapHl_CjdNE8pl4vbWfJUk7C6-BfiRfVUfVkeatPAqC6l8bshKeYDkCjrr7KvWuNXFfwgkk7d2gI1Ptz0w2cQ"/>
+</div>
+</div>
+<span class="text-[14px] text-text-secondary">Round</span>
+</button>
+<!-- Square -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[#ffffff26] bg-surface-dim hover:bg-white/5 transition-colors">
+<div class="h-20 flex items-center justify-center mb-2">
+<div class="sprite-mask shape-square">
+<img alt="Square" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCWOnCNe5Rs_WhwE_RfbtIe5Swol9Z50Ah0C9LlphzWqe_iVqHo9EFKmcFgrZan0rmeXJOyRZqFwPzOsvJlDQQEw0ZGx1HvAXeJGjCsn9KsXa6Gn6Apt8_B-O-w6KQPo0coL_i7FLHVLZE3NTpU1OW00Tka3Of71cGapHl_CjdNE8pl4vbWfJUk7C6-BfiRfVUfVkeatPAqC6l8bshKeYDkCjrr7KvWuNXFfwgkk7d2gI1Ptz0w2cQ"/>
+</div>
+</div>
+<span class="text-[14px] text-text-secondary">Square</span>
+</button>
+<!-- Heart -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[#ffffff26] bg-surface-dim hover:bg-white/5 transition-colors">
+<div class="h-20 flex items-center justify-center mb-2">
+<div class="sprite-mask shape-heart">
+<img alt="Heart" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCWOnCNe5Rs_WhwE_RfbtIe5Swol9Z50Ah0C9LlphzWqe_iVqHo9EFKmcFgrZan0rmeXJOyRZqFwPzOsvJlDQQEw0ZGx1HvAXeJGjCsn9KsXa6Gn6Apt8_B-O-w6KQPo0coL_i7FLHVLZE3NTpU1OW00Tka3Of71cGapHl_CjdNE8pl4vbWfJUk7C6-BfiRfVUfVkeatPAqC6l8bshKeYDkCjrr7KvWuNXFfwgkk7d2gI1Ptz0w2cQ"/>
+</div>
+</div>
+<span class="text-[14px] text-text-secondary">Heart</span>
+</button>
+<!-- Diamond -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[#ffffff26] bg-surface-dim hover:bg-white/5 transition-colors">
+<div class="h-20 flex items-center justify-center mb-2">
+<div class="sprite-mask shape-diamond">
+<img alt="Diamond" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCWOnCNe5Rs_WhwE_RfbtIe5Swol9Z50Ah0C9LlphzWqe_iVqHo9EFKmcFgrZan0rmeXJOyRZqFwPzOsvJlDQQEw0ZGx1HvAXeJGjCsn9KsXa6Gn6Apt8_B-O-w6KQPo0coL_i7FLHVLZE3NTpU1OW00Tka3Of71cGapHl_CjdNE8pl4vbWfJUk7C6-BfiRfVUfVkeatPAqC6l8bshKeYDkCjrr7KvWuNXFfwgkk7d2gI1Ptz0w2cQ"/>
+</div>
+</div>
+<span class="text-[14px] text-text-secondary">Diamond</span>
+</button>
+<!-- Oblong -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[#ffffff26] bg-surface-dim hover:bg-white/5 transition-colors">
+<div class="h-20 flex items-center justify-center mb-2">
+<div class="sprite-mask shape-oblong">
+<img alt="Oblong" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCWOnCNe5Rs_WhwE_RfbtIe5Swol9Z50Ah0C9LlphzWqe_iVqHo9EFKmcFgrZan0rmeXJOyRZqFwPzOsvJlDQQEw0ZGx1HvAXeJGjCsn9KsXa6Gn6Apt8_B-O-w6KQPo0coL_i7FLHVLZE3NTpU1OW00Tka3Of71cGapHl_CjdNE8pl4vbWfJUk7C6-BfiRfVUfVkeatPAqC6l8bshKeYDkCjrr7KvWuNXFfwgkk7d2gI1Ptz0w2cQ"/>
+</div>
+</div>
+<span class="text-[14px] text-text-secondary">Oblong</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Actions -->
+<div class="px-6 pb-8 flex flex-col gap-6 items-center">
+<button class="text-[13px] text-text-secondary hover:text-text-primary transition-colors underline-offset-4 hover:underline">
+        Not sure — I'll figure it out later
+    </button>
+<button class="w-full py-[18px] rounded-full bg-gradient-to-r from-primary-container to-obsidian-rose-accent-strong text-on-primary-container text-[16px] font-semibold active:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+        Confirm Shape
+        <i class="ti ti-arrow-right text-[18px]"></i>
+</button>
+</div>
+</div>
+<!-- Scripts for simple interactions -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tiles = document.querySelectorAll('.grid button');
+            
+            tiles.forEach(tile => {
+                tile.addEventListener('click', () => {
+                    // Remove active state from all
+                    tiles.forEach(t => {
+                        t.classList.remove('tile-active');
+                        t.classList.remove('bg-surface-active', 'border-primary-container', 'border-[2px]');
+                        t.classList.add('border-[#ffffff26]', 'border', 'bg-surface-dim');
+                        const check = t.querySelector('.absolute');
+                        if (check) check.remove();
+                        const subtitle = t.querySelector('span.text-\\[11px\\]');
+                        if (subtitle) subtitle.remove();
+                        const text = t.querySelector('span.text-\\[14px\\]');
+                        if (text) {
+                            text.classList.remove('text-text-primary', 'font-medium');
+                            text.classList.add('text-text-secondary');
+                        }
+                    });
+
+                    // Add active state to clicked
+                    tile.classList.add('tile-active');
+                    tile.classList.remove('border-[#ffffff26]', 'border', 'bg-surface-dim');
+                    tile.classList.add('border-primary-container', 'border-[2px]', 'bg-surface-active');
+                    
+                    const text = tile.querySelector('span.text-\\[14px\\]');
+                    if (text) {
+                        text.classList.add('text-text-primary', 'font-medium');
+                        text.classList.remove('text-text-secondary');
+                    }
+
+                    // Add subtitle if missing
+                    if (!tile.querySelector('span.text-\\[11px\\]')) {
+                        const sub = document.createElement('span');
+                        sub.className = 'text-[11px] text-primary-container mt-1';
+                        sub.textContent = 'Widest at cheeks'; // Simplified logic, real app would match text to shape
+                        tile.insertBefore(sub, text.nextSibling);
+                    }
+
+                    // Add checkmark
+                    if (!tile.querySelector('.absolute')) {
+                        const checkMark = document.createElement('div');
+                        checkMark.className = 'absolute top-2 right-2 w-5 h-5 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center';
+                        checkMark.innerHTML = `<i class="ti ti-check text-[12px]"></i>`;
+                        tile.appendChild(checkMark);
+                    }
+                    
+                    // Trigger haptic feedback if available
+                    if (navigator.vibrate) {
+                        navigator.vibrate(50);
+                    }
+                });
+            });
+        });
+    </script>
+</body></html>

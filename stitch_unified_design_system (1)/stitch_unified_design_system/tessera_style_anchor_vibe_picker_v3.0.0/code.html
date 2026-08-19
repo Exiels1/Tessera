@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - Style Anchor Vibe Picker</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#edb8cc",
+                        "surface-bright": "#3a383b",
+                        "inverse-surface": "#e6e1e4",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "surface-container": "#201f21",
+                        "outline-variant": "#4f4448",
+                        "outline": "#9c8d91",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "secondary-fixed": "#5ffdc1",
+                        "on-tertiary-container": "#3e5636",
+                        "surface-container-lowest": "#0f0e10",
+                        "on-surface": "#e6e1e4",
+                        "surface-container-high": "#2b292c",
+                        "on-primary-fixed": "#301120",
+                        "primary-container": "#e8b4c8",
+                        "tertiary": "#cbe6bd",
+                        "emerald-eclipse-surface": "#101815",
+                        "obsidian-rose-surface": "#17141A",
+                        "background": "#141315",
+                        "primary-fixed": "#ffd8e6",
+                        "error": "#ffb4ab",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "secondary-container": "#00c991",
+                        "error-container": "#93000a",
+                        "on-primary": "#482535",
+                        "surface-dim": "#141315",
+                        "on-background": "#e6e1e4",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "surface-variant": "#363436",
+                        "inverse-on-surface": "#313032",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "secondary": "#41e5ab",
+                        "primary": "#ffd2e2",
+                        "on-tertiary": "#203619",
+                        "text-primary": "#F5F0F0",
+                        "surface-tint": "#edb8cc",
+                        "surface-container-low": "#1c1b1d",
+                        "on-secondary": "#003826",
+                        "on-secondary-container": "#004e36",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "on-secondary-fixed": "#002115",
+                        "tertiary-fixed": "#cfebc1",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#d3c2c7",
+                        "on-secondary-fixed-variant": "#005139",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "emerald-eclipse-bg": "#060B08",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "text-secondary": "#B8AEB2",
+                        "tertiary-container": "#afcaa2",
+                        "on-error": "#690005",
+                        "surface": "#141315",
+                        "surface-container-highest": "#363436",
+                        "on-tertiary-fixed": "#0b2006",
+                        "on-primary-container": "#6b4455",
+                        "inverse-primary": "#7c5264"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "card-padding": "24px",
+                        "vibe-gap": "8px",
+                        "stack-overlap": "-12px",
+                        "header-gap": "28px"
+                    },
+                    "fontFamily": {
+                        "numeral": ["Inter"],
+                        "body": ["Inter"],
+                        "caption": ["Inter"],
+                        "title": ["Inter"],
+                        "display": ["Inter"]
+                    },
+                    "fontSize": {
+                        "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }],
+                        "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "title": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0B0A0C; /* Fallback */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .app-frame {
+            width: 390px;
+            height: 844px;
+            overflow: hidden;
+            background-color: #0B0A0C;
+        }
+        
+        /* Specific overrides for this screen */
+        .text-micro { font-size: 11px; line-height: 14px; }
+        .text-small { font-size: 13px; line-height: 18px; }
+        .text-medium-bold { font-size: 15px; line-height: 20px; font-weight: 700; }
+        .border-active { border: 1.5px solid #E8B4C8; }
+        .border-inactive { border: 1px solid rgba(255,255,255,0.08); }
+        .cta-gradient { background: linear-gradient(90deg, #E8B4C8 0%, #D98FAA 100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black">
+<div class="app-frame flex flex-col justify-between pt-[14px] px-[20px] pb-[20px] relative">
+<!-- Top Header -->
+<header class="h-[52px] flex items-center shrink-0 w-full mb-4">
+<button class="flex items-center text-text-secondary hover:text-primary transition-colors absolute left-[20px]">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+<span class="text-micro ml-1 font-medium">Item Detail</span>
+</button>
+<div class="flex flex-col items-center justify-center w-full">
+<h1 class="text-medium-bold text-text-primary tracking-tight">Style with the blazer</h1>
+<p class="text-micro text-text-secondary mt-0.5">3 ways to wear it today</p>
+</div>
+</header>
+<!-- Card List -->
+<main class="flex-1 flex flex-col gap-[10px] overflow-y-auto hide-scrollbar w-full">
+<!-- Card 1 (Active) -->
+<div class="bg-obsidian-rose-surface border-active rounded-[18px] p-3 flex gap-4 items-center cursor-pointer transform transition-transform active:scale-98">
+<div class="w-[64px] h-[78px] bg-[#1C181E] rounded-xl shrink-0 flex items-center justify-center overflow-hidden relative">
+<img class="object-cover w-full h-full opacity-80 mix-blend-screen" data-alt="A meticulously styled, moody dark-mode minimalist composition featuring a sleek black blazer layered over a crisp white dress shirt and tailored charcoal trousers, presented as isolated garments floating against a deep, pure #1C181E void. High contrast, sharp edges, premium fashion catalog aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRjmhFCTA6z8ecDE9fArFRmxswBMyqxsVBgioduWkcXluafTOlb2_46GO1FUupqAx8y1rNgxxh_uw1bqep2o86esoXHKAkh-iAQt0ag8SBTBnC5D2DIBka0oCQXzILVLUcZg2yE18_uU8k7W4CcZ3Y-fape2SZnmFtlqH_x2MrJLrtShfU4NEgejn4kozr4XjotH3ozQbts71dDdthRFT7ZYx6ULSd2s6k7HsMGI4_bjlpKZtHhQdt"/>
+</div>
+<div class="flex flex-col flex-1">
+<div class="inline-flex items-center self-start bg-[#E8B4C8] rounded px-1.5 py-0.5 mb-1.5">
+<span class="text-[10px] font-bold text-[#3A1420] tracking-wider leading-none">SERIOUS</span>
+</div>
+<h2 class="text-[14px] font-semibold text-text-primary leading-tight mb-1">Blazer, white shirt, tailored trouser</h2>
+<p class="text-[12px] text-text-secondary">Oxford loafers</p>
+</div>
+</div>
+<!-- Card 2 (Unselected) -->
+<div class="bg-obsidian-rose-surface border-inactive rounded-[18px] p-3 flex gap-4 items-center cursor-pointer transform transition-transform active:scale-98 hover:bg-obsidian-rose-surface-alt">
+<div class="w-[64px] h-[78px] bg-[#1C181E] rounded-xl shrink-0 flex items-center justify-center overflow-hidden relative">
+<img class="object-cover w-full h-full opacity-70 mix-blend-screen" data-alt="A moody, high-contrast flat lay style composition isolated on a solid #1C181E dark background, showing a relaxed structured blazer paired with a faded graphic vintage tee and straight leg raw denim jeans. Minimalist fashion presentation, sharp lighting, premium editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBo0_34et6mBH6GnhHHOy9keBzUWV35ncq7_8mJHynp18fmEhpHVS0vltt_w7TzMLUDMEoFwDiinYKe2_U1bnCECYEkK3DAxbc5LqpeKio20bYjpW1aTYgOoJiC2AIchPDD52rHHP6OWjokqJVJvPIGUyrWLeM2KlIv-JYuF2Uv8BZ2tBIf8Es1reMnUgFUnuWsaukn97KM2BArIcDVFDhqEMPIMNboe39xirnLhWhR2-Gnc9dHG38"/>
+</div>
+<div class="flex flex-col flex-1">
+<div class="inline-flex items-center self-start bg-[#1F1A21] border border-divider rounded px-1.5 py-0.5 mb-1.5">
+<span class="text-[10px] font-bold text-text-secondary tracking-wider leading-none">NORMAL</span>
+</div>
+<h2 class="text-[14px] font-medium text-text-secondary leading-tight mb-1">Blazer, graphic tee, straight denim</h2>
+<p class="text-[12px] text-outline">Vintage Dunks</p>
+</div>
+</div>
+<!-- Card 3 (Unselected) -->
+<div class="bg-obsidian-rose-surface border-inactive rounded-[18px] p-3 flex gap-4 items-center cursor-pointer transform transition-transform active:scale-98 hover:bg-obsidian-rose-surface-alt">
+<div class="w-[64px] h-[78px] bg-[#1C181E] rounded-xl shrink-0 flex items-center justify-center overflow-hidden relative">
+<img class="object-cover w-full h-full opacity-70 mix-blend-screen" data-alt="Sophisticated evening fashion arrangement featuring an oversized black blazer styled with a luxurious dark silk camisole and flowing wide-leg trousers. Isolated against a pure deep #1C181E dark mode backdrop. Elegant, minimalist lighting creating subtle highlights on the silk fabric." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2YpFrGslmyuIGhStC7cyWju0YbMoDyf2EdyRFUTJSXoav_KgzVRuXggvapgjfj_k1qh4TVLpVYibEpPfgWsx1ZItoQQBeoDvJrEfr4RdPGx2pOv3xCnXEV8QIsAxyQnVvWGE9f2L1ApZUl1a0i1_a3M32nVS_zSV9bIr2yyLgALYh2CnpTRSyyfF1GEjmm_SHP4jM9xje92J5Ub8K65j7xgBoOj1ilRd4W71fcu-H3smMhNV6p_Yu"/>
+</div>
+<div class="flex flex-col flex-1">
+<div class="inline-flex items-center self-start bg-[#1F1A21] border border-divider rounded px-1.5 py-0.5 mb-1.5">
+<span class="text-[10px] font-bold text-text-secondary tracking-wider leading-none">ATTRACTIVE</span>
+</div>
+<h2 class="text-[14px] font-medium text-text-secondary leading-tight mb-1">Blazer over silk cami, wide trouser</h2>
+<p class="text-[12px] text-outline">Heeled boots</p>
+</div>
+</div>
+</main>
+<!-- Primary CTA -->
+<div class="w-full pt-4 shrink-0">
+<button class="w-full h-[48px] rounded-full cta-gradient flex items-center justify-center transform transition-all active:scale-95 shadow-[0_8px_32px_rgba(232,180,200,0.15)]">
+<span class="text-[13px] font-bold text-[#3A1420]">Use this fit today</span>
+</button>
+</div>
+</div>
+<style>
+        /* Utility to hide scrollbar but keep functionality */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TESSERA - Closet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#363436",
+                      "on-surface": "#e6e1e4",
+                      "text-secondary": "#B8AEB2",
+                      "secondary-container": "#00c991",
+                      "on-surface-variant": "#d3c2c7",
+                      "primary-fixed-dim": "#edb8cc",
+                      "primary-fixed": "#ffd8e6",
+                      "on-secondary-container": "#004e36",
+                      "on-primary-container": "#6b4455",
+                      "surface-container-lowest": "#0f0e10",
+                      "emerald-eclipse-surface-alt": "#16211C",
+                      "surface-dim": "#141315",
+                      "on-secondary-fixed": "#002115",
+                      "inverse-surface": "#e6e1e4",
+                      "tertiary-fixed": "#cfebc1",
+                      "surface-bright": "#3a383b",
+                      "outline": "#9c8d91",
+                      "obsidian-rose-accent-strong": "#D98FAA",
+                      "outline-variant": "#4f4448",
+                      "primary-container": "#e8b4c8",
+                      "text-primary": "#F5F0F0",
+                      "error": "#ffb4ab",
+                      "tertiary-fixed-dim": "#b3cea6",
+                      "obsidian-rose-surface-alt": "#1F1A21",
+                      "on-primary-fixed-variant": "#623b4c",
+                      "obsidian-rose-surface": "#17141A",
+                      "secondary-fixed-dim": "#39e0a6",
+                      "obsidian-rose-bg": "#0B0A0C",
+                      "inverse-on-surface": "#313032",
+                      "error-container": "#93000a",
+                      "emerald-eclipse-bg": "#060B08",
+                      "on-secondary-fixed-variant": "#005139",
+                      "on-primary-fixed": "#301120",
+                      "on-tertiary-fixed-variant": "#364d2e",
+                      "secondary": "#41e5ab",
+                      "primary": "#ffd2e2",
+                      "surface-tint": "#edb8cc",
+                      "emerald-eclipse-accent-strong": "#1FB582",
+                      "surface-container-high": "#2b292c",
+                      "emerald-eclipse-surface": "#101815",
+                      "on-primary": "#482535",
+                      "secondary-fixed": "#5ffdc1",
+                      "on-tertiary-container": "#3e5636",
+                      "on-tertiary": "#203619",
+                      "on-tertiary-fixed": "#0b2006",
+                      "background": "#141315",
+                      "surface": "#141315",
+                      "on-error-container": "#ffdad6",
+                      "surface-container": "#201f21",
+                      "tertiary": "#cbe6bd",
+                      "on-error": "#690005",
+                      "on-background": "#e6e1e4",
+                      "tertiary-container": "#afcaa2",
+                      "surface-container-low": "#1c1b1d",
+                      "on-secondary": "#003826",
+                      "inverse-primary": "#7c5264",
+                      "divider": "rgba(255,255,255,0.08)",
+                      "surface-variant": "#363436"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-overlap": "-12px",
+                      "card-padding": "24px",
+                      "vibe-gap": "8px",
+                      "header-gap": "28px"
+              },
+              "fontFamily": {
+                      "title": [
+                              "Inter", "sans-serif"
+                      ],
+                      "numeral": [
+                              "Inter", "sans-serif"
+                      ],
+                      "body": [
+                              "Inter", "sans-serif"
+                      ],
+                      "display": [
+                              "Inter", "sans-serif"
+                      ],
+                      "caption": [
+                              "Inter", "sans-serif"
+                      ]
+              },
+              "fontSize": {
+                      "title": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "numeral": [
+                              "28px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "0px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body": [
+                              "15px",
+                              {
+                                      "lineHeight": "22px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "34px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "caption": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-obsidian-rose-bg text-text-primary font-body antialiased min-h-screen relative pb-24 mx-auto max-w-md w-full shadow-2xl overflow-x-hidden">
+<main class="w-full">
+<!-- HEADER BAR OVERRIDE (Screen Specific) -->
+<div class="px-5 pt-4 pb-2 flex justify-between items-center h-10 mb-2 mt-4">
+<h2 class="text-[22px] font-bold text-text-primary">Closet</h2>
+<button class="text-text-secondary hover:text-text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="search" style="font-size: 24px;">search</span>
+</button>
+</div>
+<!-- SUB-SEGMENTED VIEW SWITCHER -->
+<div class="mx-5 bg-obsidian-rose-surface rounded-xl p-1 mb-4 flex">
+<button class="w-1/2 bg-primary-container text-obsidian-rose-bg text-[12px] font-bold py-2 rounded-lg transition-all shadow-sm">
+                Wardrobe
+            </button>
+<button class="w-1/2 bg-transparent text-text-secondary text-[12px] font-medium py-2 rounded-lg transition-all hover:bg-white/5">
+                Hair
+            </button>
+</div>
+<!-- CATEGORY FILTER CHIPS ROW -->
+<div class="flex overflow-x-auto no-scrollbar pl-5 mb-4 gap-2 pb-2">
+<button class="whitespace-nowrap px-4 py-1.5 bg-obsidian-rose-surface-alt border border-primary-container text-text-primary text-[11px] font-medium rounded-full flex-shrink-0 transition-all">
+                All · 34
+            </button>
+<button class="whitespace-nowrap px-4 py-1.5 bg-obsidian-rose-surface-alt border border-divider text-text-secondary text-[11px] font-medium rounded-full flex-shrink-0 transition-all hover:bg-white/5">
+                Tops · 14
+            </button>
+<button class="whitespace-nowrap px-4 py-1.5 bg-obsidian-rose-surface-alt border border-divider text-text-secondary text-[11px] font-medium rounded-full flex-shrink-0 transition-all hover:bg-white/5">
+                Bottoms · 8
+            </button>
+<button class="whitespace-nowrap px-4 py-1.5 bg-obsidian-rose-surface-alt border border-divider text-text-secondary text-[11px] font-medium rounded-full flex-shrink-0 transition-all hover:bg-white/5">
+                Kicks · 8
+            </button>
+</div>
+<!-- WARDROBE ASSET GRID (2-COLUMN) -->
+<div class="mx-5 grid grid-cols-2 gap-3 mb-24">
+<!-- Ghost Add Card -->
+<div class="h-[160px] rounded-[20px] border-[1.5px] border-dashed border-primary-container flex flex-col items-center justify-center gap-2 cursor-pointer hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-primary-container" style="font-size: 28px;">add</span>
+<span class="text-[13px] font-semibold text-primary-container">Add Piece</span>
+</div>
+<!-- Normal Item 1 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm">
+<img class="object-contain w-[85%] h-[85%]" data-alt="A stylish minimalist black cotton t-shirt neatly folded on a dark reflective surface, cinematic lighting, modern fashion photography, high contrast, deep blacks and crisp edges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW3CLEO2rxT20Wg8CaimSoTuQU2FxMobTupatOxWdpF1EhWbIZaB8eRUHt1w3kXbbTBJ0xXW8jdpmuBwdAtFsXb3z1Bvy8VbyjKAcobJ950tLDcpIn3ZpExsnZX4OfE8vlPhNBLDbc6TfzzZhQAnkKlZqDoFUq-3aBD6X7A8XYm6-KnO3hTWCDfsvuXYGN6ihK4kmgMGIrOXZ-xxvWiqJueSNho-BN7xM2jLpxG_JrmVlAslZMIZS8"/>
+</div>
+<!-- Normal Item 2 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm">
+<img class="object-contain w-[85%] h-[85%]" data-alt="A pair of distressed blue denim jeans laid flat on a sleek black studio background, directional softbox lighting emphasizing the texture of the fabric, premium minimalist styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO3oRxU9zW3HsZG3EkAgKNwMfjpuFwHGsn5TgPBbAlP1srFE_B8nL9E2L5TdVkr3cyiqkkzMlrK1DV6Mhu-m4_Q-CwZXQsuMt8mep-ecC1VeAr1nm3QfyRWYzKWQqxY-TNx8dmUK5938hNBr02oKqfaQNjnZvjXO7M0m4NF6hlQkBSNRlVod8hQiDJSlTi0ilJLx1Ad4Lc32P3s_wv-JHhAnvJtJ0B6AVA-Go4pdQ3doZnJDvargtR"/>
+</div>
+<!-- Tagged Item 3 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm">
+<div class="absolute top-3 right-3 w-2 h-2 bg-text-secondary rounded-full z-10"></div>
+<img class="object-contain w-[85%] h-[85%]" data-alt="A classic white Oxford dress shirt resting on a dark slate background, sharp dramatic shadows, clean and pristine aesthetic, professional wardrobe staple." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZKJg3n1kEtxluK0obDaNPOkOzP_u6lM0vz4osru_TtrjYejYJ1pCgwkDNqst2AXlzz-bKVBd2OdVGnAL2ZbWT86gaavDNPBVnVgW1xjvb00sne01tOVzZ3mfCNmUrum6hdz_TBA9_CWfQcuFZcKQk8wWlshwoylAukU97ZN2xvepiz8cTXhw1aoa64PkERlnAWF0gwZhbCFxHTnogJlC39AcJtK5swwjb0VJfEqquWMQlVRwpCOqU"/>
+</div>
+<!-- In Wash Item 4 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm opacity-45">
+<img class="object-contain w-[85%] h-[85%]" data-alt="A cozy grey cashmere crewneck sweater on a matte black background, soft diffused lighting highlighting the soft knits, luxurious casual wear." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD55sLfMb0lGiAUc9gJk4Eumu5JQih8pvdxw25SRs1A2FdCO3zp0Quh2GfD55_L1_BgcWzpfDSahF57ruShvZ69IPTZ3PqMXuEaAmWFI2g4-4sJ1gztu2R3mrU8nl99UT1O4pRrUdQyKsMxR96-IHi97I_Cg5306eI6z06wnV3lF3k_avSGTBZxJ1KEuNAjXhwm0iW_XDAAv96C9XGL0uG898CDKGzWbiWjxZ52Z0tgLzWGYocpYNyo"/>
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-black/80 px-2.5 py-1 rounded-md text-text-secondary text-[10px] font-bold tracking-wider whitespace-nowrap backdrop-blur-sm uppercase">
+                    IN WASH
+                 </div>
+</div>
+<!-- Normal Item 5 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm">
+<img class="object-contain w-[85%] h-[85%]" data-alt="A sleek black leather motorcycle jacket displayed against a pitch black background, subtle rim lighting outlining the silhouette, edgy high-end fashion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq7tzk6Vanjr88E9_K0LaGa97ATIIZl38t_30oxvTGX0E6wr50mghrkwC1GrZl6geWLVpjalV9c0KxQV28s3ODpq68_41FsRTmbMg7CUG1N_QGLhRFI7PAbsVhYQjweCvEQwpLW5UUpgxUN-xFQVqvS0xVomG163fKaDuVFOjJJ1ohpqaE8HWciVZIpvenYn3vWYYIhLk1AQ1ShJ0IgKHRtTdes6aRUwJTevunFwPh4RwXwwItu8J-"/>
+</div>
+<!-- Normal Item 6 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm">
+<img class="object-contain w-[85%] h-[85%]" data-alt="A pair of clean white minimalist sneakers floating slightly above a dark reflective floor, studio spot lighting, futuristic and sharp presentation, streetwear aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0ExRa7WDgDb7yoSEhZuDO5lcGZUVxVp53CVpbvUrzvNCC_GQ9J6BMHQcD2TjqUQadLnZSQZXJgdW_9FCU-T3KUnJPgZz7L4M-IQvdRjPs-sJjFhXcGAV-8maUtZZ1GoTFMKpJ4fYptBAvzX2EUKlFpWPdW6Mr9a699quNxDAN2-5JHJptwPcIvuHW3oyTgegDii1RVOsN-yzV9fpN0lBkeO0-DMZSHQ1drOYXrEcYiKuWsubk9Ato"/>
+</div>
+<!-- Normal Item 7 -->
+<div class="h-[160px] bg-obsidian-rose-surface rounded-[20px] relative overflow-hidden flex items-center justify-center shadow-sm">
+<img class="object-contain w-[85%] h-[85%]" data-alt="A stylish minimalist black cotton t-shirt neatly folded on a dark reflective surface, cinematic lighting, modern fashion photography, high contrast, deep blacks and crisp edges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW3CLEO2rxT20Wg8CaimSoTuQU2FxMobTupatOxWdpF1EhWbIZaB8eRUHt1w3kXbbTBJ0xXW8jdpmuBwdAtFsXb3z1Bvy8VbyjKAcobJ950tLDcpIn3ZpExsnZX4OfE8vlPhNBLDbc6TfzzZhQAnkKlZqDoFUq-3aBD6X7A8XYm6-KnO3hTWCDfsvuXYGN6ihK4kmgMGIrOXZ-xxvWiqJueSNho-BN7xM2jLpxG_JrmVlAslZMIZS8"/>
+</div>
+</div>
+</main>
+<!-- BottomNavBar from JSON -->
+<nav class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex gap-8 items-center bg-obsidian-rose-surface w-auto rounded-full px-6 py-3 border border-divider shadow-[0_8px_32px_rgba(0,0,0,0.32)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home_app_logo">home_app_logo</span>
+</a>
+<!-- Active Tab: Closet -->
+<a class="flex flex-col items-center justify-center text-primary-container scale-110 haptic-pulse" href="#">
+<span class="material-symbols-outlined fill" data-icon="checkroom" data-weight="fill">checkroom</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="archive">archive</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</a>
+</nav>
+</body></html>

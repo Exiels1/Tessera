@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Tessera - Bottoms Layer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#3a383b",
+                        "tertiary-container": "#afcaa2",
+                        "on-tertiary-fixed": "#0b2006",
+                        "error-container": "#93000a",
+                        "outline": "#9c8d91",
+                        "surface": "#141315",
+                        "obsidian-rose-surface": "#17141A",
+                        "text-primary": "#F5F0F0",
+                        "emerald-eclipse-surface": "#101815",
+                        "surface-dim": "#141315",
+                        "surface-container": "#201f21",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "surface-tint": "#edb8cc",
+                        "surface-container-high": "#2b292c",
+                        "primary-container": "#e8b4c8",
+                        "on-primary": "#482535",
+                        "surface-variant": "#363436",
+                        "on-error": "#690005",
+                        "on-background": "#e6e1e4",
+                        "outline-variant": "#4f4448",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "tertiary": "#cbe6bd",
+                        "on-secondary": "#003826",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "on-secondary-fixed-variant": "#005139",
+                        "on-secondary-container": "#004e36",
+                        "on-primary-container": "#6b4455",
+                        "text-secondary": "#B8AEB2",
+                        "on-secondary-fixed": "#002115",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#00c991",
+                        "secondary": "#41e5ab",
+                        "primary-fixed-dim": "#edb8cc",
+                        "surface-container-low": "#1c1b1d",
+                        "emerald-eclipse-bg": "#060B08",
+                        "on-error-container": "#ffdad6",
+                        "on-surface": "#e6e1e4",
+                        "primary": "#ffd2e2",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "on-tertiary": "#203619",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "surface-container-lowest": "#0f0e10",
+                        "inverse-primary": "#7c5264",
+                        "background": "#141315",
+                        "tertiary-fixed": "#cfebc1",
+                        "on-surface-variant": "#d3c2c7",
+                        "on-primary-fixed": "#301120",
+                        "on-tertiary-container": "#3e5636",
+                        "inverse-surface": "#e6e1e4",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "surface-container-highest": "#363436",
+                        "secondary-fixed": "#5ffdc1",
+                        "primary-fixed": "#ffd8e6",
+                        "inverse-on-surface": "#313032",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "on-tertiary-fixed-variant": "#364d2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "vibe-gap": "8px",
+                        "card-padding": "24px",
+                        "stack-overlap": "-12px",
+                        "header-gap": "28px",
+                        "safe": "env(safe-area-inset-bottom, 20px)"
+                    },
+                    "fontFamily": {
+                        "title": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "caption": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "numeral": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    "fontSize": {
+                        "title": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0B0A0C; color: #F5F0F0; -webkit-font-smoothing: antialiased; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .layer-shadow { box-shadow: 0 4px 16px rgba(0,0,0,0.24); }
+        .deep-shadow { box-shadow: 0 12px 24px rgba(0,0,0,0.5); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-obsidian-rose-bg text-text-primary h-screen w-full overflow-hidden flex flex-col relative max-w-[390px] mx-auto border-x border-divider shadow-2xl">
+<!-- Top App Bar -->
+<header class="flex justify-between items-center px-header-gap h-16 w-full bg-obsidian-rose-bg sticky top-0 z-40">
+<div class="flex items-center space-x-2 bg-obsidian-rose-surface-alt px-3 py-1.5 rounded-full">
+<svg class="w-4 h-4 text-primary-container" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="text-caption font-bold text-primary-container">14</span>
+</div>
+<h1 class="text-[15px] font-semibold tracking-[2px] text-text-primary uppercase">Tessera</h1>
+<div class="text-[12px] font-mono text-text-secondary">
+            72° Dry · Abuja
+        </div>
+</header>
+<!-- Vibe Selector -->
+<div class="w-full px-4 py-2 flex items-center space-x-vibe-gap overflow-x-auto hide-scrollbar shrink-0">
+<button class="px-5 py-2 rounded-lg bg-primary-container text-on-primary text-caption font-bold whitespace-nowrap transition-transform active:scale-95">Drippy</button>
+<button class="px-5 py-2 rounded-lg bg-obsidian-rose-surface-alt border border-divider text-text-secondary text-caption whitespace-nowrap hover:bg-surface-variant transition-colors active:scale-95">Attractive</button>
+<button class="px-5 py-2 rounded-lg bg-obsidian-rose-surface-alt border border-divider text-text-secondary text-caption whitespace-nowrap hover:bg-surface-variant transition-colors active:scale-95">Serious</button>
+<button class="px-5 py-2 rounded-lg bg-obsidian-rose-surface-alt border border-divider text-text-secondary text-caption whitespace-nowrap hover:bg-surface-variant transition-colors active:scale-95">Normal</button>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-4 pb-32 hide-scrollbar flex flex-col space-y-6 mt-4">
+<!-- Hero Garment Container -->
+<div class="w-full bg-obsidian-rose-surface rounded-[24px] p-6 flex flex-col items-center layer-shadow border border-divider relative">
+<!-- Asset Box (Component C1) -->
+<div class="w-full h-[190px] bg-obsidian-rose-bg rounded-xl flex items-center justify-center relative overflow-hidden deep-shadow mb-4">
+<img class="object-contain h-full w-full scale-110" data-alt="A highly detailed, ultra-realistic studio photograph of relaxed wide-fit trousers in a charcoal grey color. The garment is perfectly lit on a pure black background, showcasing the texture of the fabric, the crisp folds, and modern minimalist aesthetic. High fashion lighting, sharp focus, 8k resolution, maintaining a moody, premium tech-apparel vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAX0WglKRcMqGbe8XYf6yU1oQ9gXf2qRFjLyKZZaNYMDMlDxWnHiTmv6F0IMJjOucyggbsFcjy_1L7lczcqFikwmkJYqzQQQO6RjXS97ETMavY313ww0OOD8mFWEDFg9GBOFUKqP2mS432_5oM_1ZHmk6cQvJpPGuEUXNszbIQvMA3iKhW6MZK6jdRZpoBQCGi6Eeig75uQ8tykCd9XETfUPVD0cTvNAe0nviXIN7W7ODXMIx4NnEa"/>
+</div>
+<!-- Metadata outside image box -->
+<div class="flex flex-col items-center space-y-1 w-full">
+<div class="text-[10px] font-mono tracking-widest text-text-secondary uppercase mb-1">2 / 3 · Bottom</div>
+<h2 class="text-body font-medium text-text-primary text-center">Relaxed Wide Fit Trousers</h2>
+<p class="text-caption text-text-secondary">Charcoal</p>
+</div>
+</div>
+<!-- Hair Styling Slot -->
+<div class="w-full bg-obsidian-rose-surface-alt rounded-2xl p-4 flex justify-between items-center border border-divider cursor-pointer active:scale-95 transition-transform">
+<div class="flex flex-col">
+<div class="flex items-center space-x-2 text-text-secondary text-[11px] uppercase tracking-wider mb-1">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span>Hair Match</span>
+</div>
+<div class="text-caption text-text-primary">Today's styling: half up, low and loose</div>
+</div>
+<svg class="w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<!-- Living Caption Box (Prompt Engine) -->
+<div class="w-full bg-obsidian-rose-surface-alt rounded-2xl p-4 border border-divider flex flex-col space-y-4">
+<div class="flex items-center space-x-3 text-text-secondary">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24"><path d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span class="text-body">Ask Tessera to change something</span>
+</div>
+<div class="flex items-center space-x-2 overflow-x-auto hide-scrollbar">
+<button class="px-4 py-1.5 rounded-full bg-obsidian-rose-surface border border-outline-variant text-caption text-text-primary whitespace-nowrap active:scale-95 transition-transform">Swap Top</button>
+<button class="px-4 py-1.5 rounded-full bg-obsidian-rose-surface border border-outline-variant text-caption text-text-primary whitespace-nowrap active:scale-95 transition-transform">Swap Kicks</button>
+<button class="px-4 py-1.5 rounded-full bg-obsidian-rose-surface border border-outline-variant text-caption text-text-primary whitespace-nowrap active:scale-95 transition-transform">Outer Layer</button>
+</div>
+</div>
+</main>
+<!-- Floating Action Button Area -->
+<div class="fixed bottom-24 left-0 w-full px-6 flex justify-center z-40 pointer-events-none">
+<button class="pointer-events-auto w-full max-w-[342px] h-14 rounded-full bg-gradient-to-r from-primary-container to-obsidian-rose-accent-strong text-on-primary font-bold text-[16px] tracking-wide shadow-[0_8px_32px_rgba(232,180,200,0.3)] flex items-center justify-center space-x-2 active:scale-95 transition-transform">
+<span>LOCK IT IN</span>
+</button>
+</div>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe bg-obsidian-rose-surface border-t border-divider shadow-[0_-4px_16px_rgba(0,0,0,0.24)] z-50 h-20 rounded-t-xl md:hidden">
+<button class="flex flex-col items-center justify-center w-16 h-12 text-primary font-bold active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-caption text-[10px] mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center w-16 h-12 text-text-secondary opacity-70 hover:text-primary hover:opacity-100 transition-colors active:scale-95">
+<span class="material-symbols-outlined">checkroom</span>
+<span class="font-caption text-[10px] mt-1">Closet</span>
+</button>
+<button class="flex flex-col items-center justify-center w-16 h-12 text-text-secondary opacity-70 hover:text-primary hover:opacity-100 transition-colors active:scale-95">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-caption text-[10px] mt-1">Archive</span>
+</button>
+<button class="flex flex-col items-center justify-center w-16 h-12 text-text-secondary opacity-70 hover:text-primary hover:opacity-100 transition-colors active:scale-95">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-caption text-[10px] mt-1">Settings</span>
+</button>
+</nav>
+</body></html>

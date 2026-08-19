@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - Add Item AI Processing State</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed": "#cfebc1",
+                        "emerald-eclipse-surface": "#101815",
+                        "on-primary-container": "#6b4455",
+                        "on-secondary": "#003826",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "surface-dim": "#141315",
+                        "surface-container-high": "#2b292c",
+                        "on-tertiary-container": "#3e5636",
+                        "on-secondary-fixed": "#002115",
+                        "surface-variant": "#363436",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "inverse-on-surface": "#313032",
+                        "secondary-fixed": "#5ffdc1",
+                        "on-background": "#e6e1e4",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "outline": "#9c8d91",
+                        "tertiary-container": "#afcaa2",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "inverse-surface": "#e6e1e4",
+                        "text-secondary": "#B8AEB2",
+                        "primary-fixed": "#ffd8e6",
+                        "secondary-container": "#00c991",
+                        "on-secondary-fixed-variant": "#005139",
+                        "text-primary": "#F5F0F0",
+                        "primary-container": "#e8b4c8",
+                        "background": "#141315",
+                        "error-container": "#93000a",
+                        "on-tertiary": "#203619",
+                        "on-error-container": "#ffdad6",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "on-surface": "#e6e1e4",
+                        "emerald-eclipse-bg": "#060B08",
+                        "surface-container-lowest": "#0f0e10",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "on-secondary-container": "#004e36",
+                        "outline-variant": "#4f4448",
+                        "on-surface-variant": "#d3c2c7",
+                        "tertiary": "#cbe6bd",
+                        "on-error": "#690005",
+                        "obsidian-rose-surface": "#17141A",
+                        "surface-bright": "#3a383b",
+                        "primary": "#ffd2e2",
+                        "surface-tint": "#edb8cc",
+                        "surface": "#141315",
+                        "on-primary-fixed": "#301120",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "surface-container-low": "#1c1b1d",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "on-tertiary-fixed": "#0b2006",
+                        "inverse-primary": "#7c5264",
+                        "secondary": "#41e5ab",
+                        "primary-fixed-dim": "#edb8cc",
+                        "on-primary": "#482535",
+                        "surface-container": "#201f21",
+                        "surface-container-highest": "#363436",
+                        "success": "#2ED9A0"
+                    },
+                    fontFamily: {
+                        "body": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "caption": ["Inter", "sans-serif"],
+                        "numeral": ["Inter", "sans-serif"],
+                        "title": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    fontSize: {
+                        "body": ["15px", { lineHeight: "22px", fontWeight: "400" }],
+                        "display": ["34px", { lineHeight: "40px", fontWeight: "600" }],
+                        "caption": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+                        "numeral": ["28px", { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" }],
+                        "title": ["22px", { lineHeight: "28px", fontWeight: "500" }]
+                    },
+                    animation: {
+                        'scanline': 'scan 2s linear infinite',
+                        'pulse-glow': 'pulseGlow 1.5s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        scan: {
+                            '0%': { transform: 'translateY(-100%)' },
+                            '100%': { transform: 'translateY(100%)' }
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: 1, transform: 'scale(1)', boxShadow: '0 0 10px 0px rgba(232, 180, 200, 0.5)' },
+                            '50%': { opacity: .7, transform: 'scale(1.1)', boxShadow: '0 0 20px 5px rgba(232, 180, 200, 0.8)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-radial-bg {
+            background: radial-gradient(circle at 50% 40%, #221820 0%, #0B0A0C 75%);
+        }
+        .scanline-gradient {
+            background: linear-gradient(to bottom, transparent, rgba(232, 180, 200, 0.4), transparent);
+        }
+    </style>
+</head>
+<body class="custom-radial-bg text-on-surface font-body h-screen w-full flex flex-col items-center justify-center overflow-hidden antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Header (No Shell Nav per instructions) -->
+<header class="absolute top-0 w-full pt-12 pb-6 px-4 flex justify-center items-center z-10">
+<h1 class="font-mono text-[12px] text-primary-container font-semibold tracking-[0.8px] uppercase">
+            Isolating Piece
+        </h1>
+</header>
+<!-- Main Container -->
+<main class="w-full max-w-md px-6 flex flex-col gap-8 z-0 mt-8">
+<!-- Image & Scanline Zone -->
+<div class="relative w-full h-[420px] bg-obsidian-rose-surface rounded-3xl border border-[rgba(232,180,200,0.25)] overflow-hidden shadow-[0_8px_32px_rgba(0,0,0,0.32)]">
+<!-- Raw Photo -->
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLuI564AM93k2q5Er9qKOMA7l7ocQryWcIugVOCdKFZkl3Q9EUx9MqPoF671UIt--BGYmI6JlaoEMJzIWiw61DOe1oB_bj4V-pprfvFQ2eeSM3glGt4o2kZjtrOi6p_kw-Jj-tTIL7tDmNcNj2QHZka-wghpEDrh532GYLP6As39NGTmvppQUA_2xX9LTpLwNOUN8P8CmyFMst0-eX7F7wWhF6-UcxtiAxrEKfthsjYxaofgnSfyzbdbfMQ');"></div>
+<!-- Scanline Animation Overlay -->
+<div class="absolute inset-0 z-10 overflow-hidden pointer-events-none">
+<div class="w-full h-full animate-scanline flex items-center">
+<div class="w-full h-12 scanline-gradient border-b border-primary-container opacity-80 shadow-[0_4px_16px_rgba(232,180,200,0.6)]"></div>
+</div>
+</div>
+<!-- Corner Accents (Decorative) -->
+<div class="absolute top-4 left-4 w-4 h-4 border-t border-l border-primary-container opacity-50"></div>
+<div class="absolute top-4 right-4 w-4 h-4 border-t border-r border-primary-container opacity-50"></div>
+<div class="absolute bottom-4 left-4 w-4 h-4 border-b border-l border-primary-container opacity-50"></div>
+<div class="absolute bottom-4 right-4 w-4 h-4 border-b border-r border-primary-container opacity-50"></div>
+</div>
+<!-- Status Indicators & Progress -->
+<div class="flex flex-col gap-6">
+<!-- Checklist -->
+<ul class="flex flex-col gap-4">
+<!-- Complete -->
+<li class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-[#2ED9A0] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-emerald-eclipse-surface text-[14px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-body text-body text-text-primary">Background removed</span>
+</li>
+<!-- Active -->
+<li class="flex items-center gap-3">
+<div class="w-6 h-6 flex items-center justify-center shrink-0 relative">
+<div class="w-3 h-3 rounded-full bg-primary-container animate-pulse-glow relative z-10"></div>
+</div>
+<span class="font-body text-body text-primary-container">Analyzing silhouette &amp; material...</span>
+</li>
+<!-- Pending -->
+<li class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full border-2 border-[#6B6570] flex items-center justify-center shrink-0"></div>
+<span class="font-body text-body text-[#6B6570]">Generating tags &amp; category</span>
+</li>
+</ul>
+<!-- Progress Bar -->
+<div class="flex flex-col gap-2 pt-2">
+<div class="w-full h-1.5 bg-[#2b292c] rounded-full overflow-hidden">
+<div class="h-full rounded-full w-[65%] transition-all duration-1000 ease-in-out bg-gradient-to-r from-obsidian-rose-surface to-primary-container relative">
+<div class="absolute right-0 top-0 bottom-0 w-8 bg-gradient-to-r from-transparent to-white opacity-30"></div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-caption text-caption text-[#8F8993]">Almost ready...</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Noise Texture Overlay (Atmospheric) -->
+<div class="fixed inset-0 pointer-events-none opacity-5 mix-blend-overlay z-50" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E');"></div>
+</body></html>

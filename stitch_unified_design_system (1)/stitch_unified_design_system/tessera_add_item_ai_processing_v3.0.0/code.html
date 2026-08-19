@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - AI Processing State</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#7c5264",
+                      "surface-bright": "#3a383b",
+                      "on-primary-fixed": "#301120",
+                      "obsidian-rose-surface": "#17141A",
+                      "on-tertiary": "#203619",
+                      "on-secondary": "#003826",
+                      "secondary-fixed-dim": "#39e0a6",
+                      "emerald-eclipse-accent-strong": "#1FB582",
+                      "emerald-eclipse-surface": "#101815",
+                      "surface-container-low": "#1c1b1d",
+                      "outline": "#9c8d91",
+                      "tertiary": "#cbe6bd",
+                      "on-error": "#690005",
+                      "on-surface-variant": "#d3c2c7",
+                      "on-secondary-fixed-variant": "#005139",
+                      "text-primary": "#F5F0F0",
+                      "outline-variant": "#4f4448",
+                      "on-primary-fixed-variant": "#623b4c",
+                      "surface-container-high": "#2b292c",
+                      "error-container": "#93000a",
+                      "emerald-eclipse-bg": "#060B08",
+                      "secondary": "#41e5ab",
+                      "primary-container": "#e8b4c8",
+                      "surface-container-highest": "#363436",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary-container": "#3e5636",
+                      "emerald-eclipse-surface-alt": "#16211C",
+                      "divider": "rgba(255,255,255,0.08)",
+                      "text-secondary": "#B8AEB2",
+                      "on-background": "#e6e1e4",
+                      "surface-container-lowest": "#0f0e10",
+                      "surface-dim": "#141315",
+                      "obsidian-rose-accent-strong": "#D98FAA",
+                      "tertiary-container": "#afcaa2",
+                      "on-primary": "#482535",
+                      "inverse-surface": "#e6e1e4",
+                      "on-tertiary-fixed-variant": "#364d2e",
+                      "background": "#141315",
+                      "surface-variant": "#363436",
+                      "secondary-fixed": "#5ffdc1",
+                      "primary-fixed": "#ffd8e6",
+                      "tertiary-fixed": "#cfebc1",
+                      "primary": "#ffd2e2",
+                      "inverse-on-surface": "#313032",
+                      "surface": "#141315",
+                      "obsidian-rose-surface-alt": "#1F1A21",
+                      "on-primary-container": "#6b4455",
+                      "on-surface": "#e6e1e4",
+                      "on-secondary-fixed": "#002115",
+                      "on-secondary-container": "#004e36",
+                      "surface-container": "#201f21",
+                      "tertiary-fixed-dim": "#b3cea6",
+                      "secondary-container": "#00c991",
+                      "surface-tint": "#edb8cc",
+                      "error": "#ffb4ab",
+                      "on-tertiary-fixed": "#0b2006",
+                      "primary-fixed-dim": "#edb8cc",
+                      "obsidian-rose-bg": "#0B0A0C"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "card-padding": "24px",
+                      "vibe-gap": "8px",
+                      "stack-overlap": "-12px",
+                      "header-gap": "28px"
+              },
+              "fontFamily": {
+                      "numeral": ["Inter"],
+                      "display": ["Inter"],
+                      "caption": ["Inter"],
+                      "title": ["Inter"],
+                      "body": ["Inter"]
+              },
+              "fontSize": {
+                      "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }],
+                      "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }],
+                      "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                      "title": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+                      "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }]
+              },
+              "backgroundImage": {
+                'radial-obsidian': 'radial-gradient(circle at 50% 40%, #221820 0%, #0B0A0C 75%)',
+                'progress-gradient': 'linear-gradient(to right, #17141A, #E8B4C8)'
+              },
+              "animation": {
+                'scanline': 'scanline 2s linear infinite',
+                'pulse-dot': 'pulse-dot 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite'
+              },
+              "keyframes": {
+                'scanline': {
+                  '0%': { transform: 'translateY(-100%)' },
+                  '100%': { transform: 'translateY(100%)' }
+                },
+                'pulse-dot': {
+                  '0%, 100%': { opacity: '1', transform: 'scale(1)' },
+                  '50%': { opacity: '.5', transform: 'scale(0.8)' }
+                }
+              }
+            },
+          },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0B0A0C; /* Fallback */
+        }
+        .mono-header {
+            font-family: monospace;
+            font-size: 12px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #E8B4C8;
+        }
+        .garment-container {
+            height: 420px;
+            border-radius: 24px;
+            background-color: #17141A;
+            border: 1px solid rgba(232, 180, 200, 0.25);
+            overflow: hidden;
+            position: relative;
+        }
+        .scanline {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 20%;
+            background: linear-gradient(to bottom, transparent, rgba(232, 180, 200, 0.4), transparent);
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-radial-obsidian min-h-screen text-text-primary antialiased flex flex-col items-center justify-center p-4">
+<!-- Header -->
+<header class="w-full max-w-md flex justify-center items-center h-16 absolute top-0">
+<h1 class="mono-header">ISOLATING PIECE</h1>
+</header>
+<!-- Main Content Area -->
+<main class="w-full max-w-md flex flex-col gap-6 mt-16 mb-8">
+<!-- Image Container -->
+<div class="garment-container shadow-[0_8px_32px_rgba(0,0,0,0.32)]">
+<img alt="Garment scan" class="w-full h-full object-cover opacity-80" data-alt="A high-resolution, starkly lit charcoal grey tailored blazer resting on a dark surface. The lighting is dramatic and clinical, highlighting the texture of the wool blend fabric. The background is a deep, immersive obsidian black, creating a high-contrast, modern minimalist aesthetic. A subtle, technological scanning aesthetic overlays the scene, with sharp focus on the garment's silhouette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5nMAAADYpyXF-ZDoJKIuBtlfLDv0oR5zRefSzG5Twftv5J9Kj9gNQcFTGByXn_Fy2BzlOYoWBl6tHijrdJTWCiHW9H8Q36ExfTrdhQ3_Y6agSAEmX_QdNlyVSKKYK-vxznG9H3PlqMIpPtquteRI4Q47s7I4iuFEQ5xJKj1NbXQQ0Zal-Yhjm7hHvznixVYcK3y8sv8LOgPSj8CdqXzRqcJRlOILrHiHS70jnpHDKLmQ5LB0w2Vqc"/>
+<!-- Scanline Animation -->
+<div class="scanline animate-scanline"></div>
+</div>
+<!-- AI Status Checklist -->
+<div class="flex flex-col gap-4 px-2">
+<!-- Step 1: Complete -->
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#2ED9A0]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body text-body text-text-primary">Background removed</span>
+</div>
+<!-- Step 2: In Progress -->
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<div class="w-3 h-3 bg-primary-container rounded-full animate-pulse-dot shadow-[0_0_8px_rgba(232,180,200,0.6)]"></div>
+</div>
+<span class="font-body text-body text-primary-container font-medium">Analyzing silhouette & material...</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="flex items-center gap-3 opacity-50">
+<span class="material-symbols-outlined text-[#6B6570]">radio_button_unchecked</span>
+<span class="font-body text-body text-[#6B6570]">Generating tags & category</span>
+</div>
+</div>
+<!-- Progress Footer -->
+<div class="mt-8 flex flex-col gap-2">
+<div class="w-full h-1 bg-obsidian-rose-surface-alt rounded-full overflow-hidden">
+<div class="h-full bg-progress-gradient rounded-full w-[65%] transition-all duration-500 ease-out"></div>
+</div>
+<p class="text-center font-caption text-caption text-text-secondary mt-2">Almost ready...</p>
+</div>
+</main>
+</body></html>

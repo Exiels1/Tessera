@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Adjust / Swap Sheet - Tessera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#41e5ab",
+                        "error-container": "#93000a",
+                        "text-secondary": "#B8AEB2",
+                        "surface-tint": "#edb8cc",
+                        "on-tertiary-fixed": "#0b2006",
+                        "on-secondary-fixed": "#002115",
+                        "emerald-eclipse-surface": "#101815",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "primary-fixed": "#ffd8e6",
+                        "error": "#ffb4ab",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "on-surface": "#e6e1e4",
+                        "on-error": "#690005",
+                        "tertiary": "#cbe6bd",
+                        "surface-container-lowest": "#0f0e10",
+                        "on-primary-container": "#6b4455",
+                        "on-surface-variant": "#d3c2c7",
+                        "outline-variant": "#4f4448",
+                        "inverse-surface": "#e6e1e4",
+                        "tertiary-fixed": "#cfebc1",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "surface-bright": "#3a383b",
+                        "surface-dim": "#141315",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "inverse-on-surface": "#313032",
+                        "emerald-eclipse-bg": "#060B08",
+                        "outline": "#9c8d91",
+                        "on-secondary-container": "#004e36",
+                        "surface-container": "#201f21",
+                        "obsidian-rose-surface": "#17141A",
+                        "on-secondary": "#003826",
+                        "surface-container-highest": "#363436",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "surface-variant": "#363436",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "primary": "#ffd2e2",
+                        "inverse-primary": "#7c5264",
+                        "on-primary": "#482535",
+                        "on-tertiary-container": "#3e5636",
+                        "primary-fixed-dim": "#edb8cc",
+                        "text-primary": "#F5F0F0",
+                        "on-tertiary": "#203619",
+                        "on-primary-fixed": "#301120",
+                        "secondary-fixed": "#5ffdc1",
+                        "surface": "#141315",
+                        "surface-container-high": "#2b292c",
+                        "primary-container": "#e8b4c8",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "surface-container-low": "#1c1b1d",
+                        "on-secondary-fixed-variant": "#005139",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e6e1e4",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "tertiary-container": "#afcaa2",
+                        "secondary-container": "#00c991",
+                        "background": "#141315",
+                        "on-tertiary-fixed-variant": "#364d2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "sheet": "28px"
+                    },
+                    "spacing": {
+                        "vibe-gap": "8px",
+                        "stack-overlap": "-12px",
+                        "card-padding": "24px",
+                        "header-gap": "28px"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter"],
+                        "caption": ["Inter"],
+                        "title": ["Inter"],
+                        "numeral": ["Inter"],
+                        "body": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "title": ["22px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }],
+                        "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-obsidian-rose-bg text-text-primary font-body antialiased min-h-screen relative overflow-hidden">
+<!-- Backdrop Context Tint -->
+<div class="absolute inset-0 bg-obsidian-rose-bg/60 z-40 backdrop-blur-sm pointer-events-none">
+<!-- Assuming Home Screen is behind, faintly visible -->
+<div class="opacity-20 flex flex-col items-center pt-20">
+<div class="w-11/12 h-[500px] bg-obsidian-rose-surface rounded-3xl border border-divider"></div>
+</div>
+</div>
+<!-- Bottom Sheet Container -->
+<div class="fixed bottom-0 left-0 w-full bg-obsidian-rose-surface rounded-t-sheet z-50 flex flex-col shadow-[0_-8px_32px_rgba(0,0,0,0.32)] border-t border-divider max-h-[580px] h-full transform transition-transform duration-300 translate-y-0 pb-safe">
+<!-- Sheet Header -->
+<div class="flex flex-col items-center pt-4 pb-2 px-6 sticky top-0 bg-obsidian-rose-surface rounded-t-sheet z-10">
+<!-- Drag Handle -->
+<div class="w-12 h-1 bg-text-secondary/30 rounded-full mb-6"></div>
+<div class="w-full flex justify-between items-start">
+<div class="flex flex-col">
+<h2 class="text-[20px] font-semibold text-text-primary leading-tight">Adjust Outfit</h2>
+<p class="text-[14px] text-text-secondary mt-1">Curated alternatives for today's vibe</p>
+</div>
+<!-- Close Button -->
+<button class="w-8 h-8 rounded-full bg-obsidian-rose-surface-alt flex items-center justify-center border border-divider hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[18px] text-text-secondary">close</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto px-6 py-4 space-y-4 no-scrollbar">
+<!-- Row 1: TOP (Collapsed) -->
+<div class="bg-obsidian-rose-surface-alt rounded-xl p-4 border border-divider flex items-center justify-between cursor-pointer hover:bg-obsidian-rose-surface transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface flex items-center justify-center overflow-hidden border border-divider">
+<img class="w-full h-full object-cover opacity-80 mix-blend-screen" data-alt="A meticulously curated flat lay of a charcoal black oversized boxy t-shirt resting on a dark slate surface, modern minimalist aesthetic, soft studio lighting, sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpbXH_IGIqwGihYBGVBQKp8SSfdy2zbxJJXPzQIyABaQBy1u9zpWdksWuooqWiUaeVnuYGbVs_vvburapdXq95ETsdtAkAoNuCu9F4lb65ns6JQWhHpyTqPr2oUuB-S8bTt2VD5zY-lxQZPwAzm3edxSvTYYpWlfkRd37PCm618HtUYlXCNB7RvkW9_IYzp8P5D2sZJnVjleUaEVqgOSBbUkNvRFgpCFYI8oNRcH-zRJEAE6sP5mfK"/>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] font-semibold tracking-wider text-text-secondary uppercase">Top</span>
+<span class="text-[14px] text-text-primary">Oversized Boxy Tee (Charcoal)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-text-secondary">expand_more</span>
+</div>
+<!-- Row 2: BOTTOM (Expanded) -->
+<div class="bg-obsidian-rose-surface-alt rounded-xl border border-primary-container/40 flex flex-col overflow-hidden">
+<!-- Expanded Header -->
+<div class="p-4 border-b border-divider flex items-center justify-between cursor-pointer bg-obsidian-rose-surface">
+<div class="flex flex-col">
+<span class="text-[10px] font-semibold tracking-wider text-primary-container uppercase">Bottom (Active)</span>
+</div>
+<span class="material-symbols-outlined text-primary-container transform rotate-180 transition-transform">expand_more</span>
+</div>
+<!-- Carousel -->
+<div class="p-4 py-5 flex gap-4 overflow-x-auto no-scrollbar snap-x">
+<!-- Card 1 (Active) -->
+<div class="min-w-[120px] w-[120px] flex flex-col items-center gap-3 snap-start relative">
+<div class="absolute -top-2 left-1/2 -translate-x-1/2 bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-0.5 rounded-full z-10 whitespace-nowrap">
+                            ACTIVE
+                        </div>
+<div class="w-20 h-24 rounded-lg bg-surface border-2 border-primary-container flex items-center justify-center overflow-hidden relative shadow-[0_4px_16px_rgba(0,0,0,0.24)]">
+<img class="w-full h-full object-cover scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLuI564AM93k2q5Er9qKOMA7l7ocQryWcIugVOCdKFZkl3Q9EUx9MqPoF671UIt--BGYmI6JlaoEMJzIWiw61DOe1oB_bj4V-pprfvFQ2eeSM3glGt4o2kZjtrOi6p_kw-Jj-tTIL7tDmNcNj2QHZka-wghpEDrh532GYLP6As39NGTmvppQUA_2xX9LTpLwNOUN8P8CmyFMst0-eX7F7wWhF6-UcxtiAxrEKfthsjYxaofgnSfyzbdbfMQ"/>
+</div>
+<div class="text-center w-full">
+<span class="text-[12px] text-text-primary font-medium block truncate w-full">Charcoal Wide</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[120px] w-[120px] flex flex-col items-center gap-3 snap-start opacity-70 hover:opacity-100 transition-opacity cursor-pointer">
+<div class="w-20 h-24 rounded-lg bg-surface border border-divider flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover scale-110" data-alt="A clean, flat lay presentation of washed indigo denim cargo pants against a dark ambient background, minimalist contemporary streetwear style, cinematic subtle rim lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJTmpzMn94M46eFnEEDBlwb1arFvpuCvAKKRBzLWzvmJpQHRgZMgxcRoBtm_a9mGu7dtKI_tncVaIQcbxt_9BoFTioozAsAG-cEXWPTDD10CeQl3BFtKw8tYGuupuXeGmOYZAETRc_Fu18Im6_d9a3y0I4aDnCYfisG0tdk9qOz2dksIELVGbGffbhl1JfzflwGfZpD8rKvX4Rq3aHKJxtnb1U5-py_tB7NIwl0CKoPT5R6CRJ2fYg"/>
+</div>
+<div class="text-center w-full">
+<span class="text-[12px] text-text-primary block truncate w-full">Washed Indigo</span>
+<span class="text-[10px] text-text-secondary mt-0.5 block">Paired often</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[120px] w-[120px] flex flex-col items-center gap-3 snap-start opacity-70 hover:opacity-100 transition-opacity cursor-pointer">
+<div class="w-20 h-24 rounded-lg bg-surface border border-divider flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover scale-110" data-alt="A sleek flat lay of pleated slate grey wide-leg trousers laid out on a dark moody surface, high-end fashion editorial style, soft diffused overhead lighting, rich textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDseFksQqNLMxS1wio9JJ3K7sffacTK1aV5ZuoDoNvZLn2nwZK4V3xQab03r1fMo_2uP4lPhWhp1nGi3GmRGKH3xxdn-Ye7VHHVzEEY58EsIWpxSAPWHymd1-5w2qO3Pnny_86au7ZFqUAfedV-LeYiH0xzBnbbgJCDpSEjo20SvmJOilGlMmr_qKuiJ3bhlhAFpoY5Eji4Rypu9YvIqUWDbCX5sRKHSXuFIAuURvGmENLQjRXyeq5"/>
+</div>
+<div class="text-center w-full">
+<span class="text-[12px] text-text-primary block truncate w-full">Pleated Slate</span>
+<span class="text-[10px] text-text-secondary mt-0.5 block">Underworn</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Row 3: KICKS (Collapsed) -->
+<div class="bg-obsidian-rose-surface-alt rounded-xl p-4 border border-divider flex items-center justify-between cursor-pointer hover:bg-obsidian-rose-surface transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface flex items-center justify-center overflow-hidden border border-divider">
+<img class="w-full h-full object-cover opacity-80 mix-blend-screen" data-alt="A premium top-down view of white and silver Salomon XT-6 sneakers on a seamless dark matte background, crisp minimalist streetwear vibe, sharp lighting highlighting technical details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhAt_n25BYZcZKTdNptTxsi_uLhZfF_B5CSXEC7P5Hv0jhLueO-u3knHKzt7Q_ojA9tNKff1bxqFWvnEQFyUqPnOglQWOhEYsnE0D_aEuIFoFHwQlJP9OsjQvCbvzZiYAMWRdJIyj9UQBGJ6uq1x1wkxLdWwI62UGCvJiqrPB-3ZYiJOsOK9tkzB_urGzlcJgvgZNBDl8R0SBqf8lPV5j4P-CjtyXuPKGFJnEayYRhOhiBtCx70s04"/>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] font-semibold tracking-wider text-text-secondary uppercase">Kicks</span>
+<span class="text-[14px] text-text-primary">Salomon XT-6 (White/Silver)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-text-secondary">expand_more</span>
+</div>
+</div>
+<!-- Sticky Footer Area -->
+<div class="p-6 pt-2 bg-obsidian-rose-surface sticky bottom-0 z-10 border-t border-divider mt-2">
+<button class="w-full py-4 rounded-full bg-obsidian-rose-surface-alt border border-divider flex items-center justify-center gap-2 hover:bg-surface-bright transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px] text-primary-container">casino</span>
+<span class="text-[14px] font-medium text-text-primary">Curated Wildcard Fit</span>
+</button>
+</div>
+</div>
+</body></html>

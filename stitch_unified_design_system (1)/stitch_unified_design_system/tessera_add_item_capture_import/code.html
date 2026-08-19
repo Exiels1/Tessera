@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add Item - Glamour Engine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#9c8d91",
+                        "on-secondary-fixed-variant": "#005139",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "on-primary-container": "#6b4455",
+                        "emerald-eclipse-surface": "#101815",
+                        "surface-container": "#201f21",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "text-primary": "#F5F0F0",
+                        "on-surface": "#e6e1e4",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "primary-fixed": "#ffd8e6",
+                        "primary": "#ffd2e2",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "inverse-primary": "#7c5264",
+                        "surface": "#141315",
+                        "on-secondary-container": "#004e36",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "surface-dim": "#141315",
+                        "text-secondary": "#B8AEB2",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#363436",
+                        "inverse-on-surface": "#313032",
+                        "tertiary": "#cbe6bd",
+                        "primary-container": "#e8b4c8",
+                        "surface-container-high": "#2b292c",
+                        "on-error": "#690005",
+                        "on-tertiary": "#203619",
+                        "surface-container-low": "#1c1b1d",
+                        "on-background": "#e6e1e4",
+                        "tertiary-fixed": "#cfebc1",
+                        "tertiary-container": "#afcaa2",
+                        "inverse-surface": "#e6e1e4",
+                        "emerald-eclipse-bg": "#060B08",
+                        "on-tertiary-fixed": "#0b2006",
+                        "outline-variant": "#4f4448",
+                        "on-primary-fixed": "#301120",
+                        "surface-tint": "#edb8cc",
+                        "background": "#141315",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "secondary": "#41e5ab",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#363436",
+                        "secondary-container": "#00c991",
+                        "on-surface-variant": "#d3c2c7",
+                        "on-tertiary-container": "#3e5636",
+                        "surface-bright": "#3a383b",
+                        "primary-fixed-dim": "#edb8cc",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "on-secondary-fixed": "#002115",
+                        "secondary-fixed": "#5ffdc1",
+                        "error-container": "#93000a",
+                        "obsidian-rose-surface": "#17141A",
+                        "on-secondary": "#003826",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "surface-container-lowest": "#0f0e10",
+                        "on-primary": "#482535",
+                        "emerald-eclipse-surface-alt": "#16211C"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "header-gap": "28px",
+                        "vibe-gap": "8px",
+                        "stack-overlap": "-12px",
+                        "card-padding": "24px"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter", "sans-serif"],
+                        "numeral": ["Inter", "sans-serif"],
+                        "caption": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "title": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "title": ["22px", { "lineHeight": "28px", "fontWeight": "500" }]
+                    },
+                    "backgroundImage": {
+                        "radial-soft": "radial-gradient(ellipse at top, #221820 0%, #0B0A0C 70%)"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .haptic-pulse:active {
+            transform: scale(0.96);
+            transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-obsidian-rose-bg bg-radial-soft min-h-screen text-text-primary font-body antialiased selection:bg-primary-container selection:text-on-primary-container overflow-hidden flex flex-col items-center justify-center">
+<!-- Mobile Container Constraint -->
+<div class="w-full max-w-md h-[884px] flex flex-col relative bg-transparent">
+<!-- TopAppBar (Transactional Context - No Nav Shell) -->
+<header class="flex justify-between items-center px-header-gap py-4 w-full z-50">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-obsidian-rose-surface-alt/50 hover:bg-obsidian-rose-surface-alt transition-colors haptic-pulse text-text-secondary">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<h1 class="font-caption text-caption tracking-[0.1em] text-text-secondary uppercase">
+                Add Item
+            </h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-obsidian-rose-surface-alt/50 hover:bg-obsidian-rose-surface-alt transition-colors haptic-pulse text-obsidian-rose-accent-strong" id="flash-toggle">
+<span class="material-symbols-outlined" data-icon="flash_off" id="flash-icon">flash_off</span>
+</button>
+</header>
+<!-- Main Camera Viewfinder Zone -->
+<main class="flex-grow flex flex-col items-center justify-center px-6 pt-4 pb-8 z-10 w-full relative">
+<!-- Viewfinder Container -->
+<div class="relative w-full max-w-[340px] h-[480px] bg-obsidian-rose-surface rounded-[24px] border border-divider overflow-hidden shadow-[0_12px_32px_rgba(0,0,0,0.4)] flex items-center justify-center">
+<!-- Live Camera Feed Simulation Placeholder -->
+<div class="absolute inset-0 bg-cover bg-center opacity-40" data-alt="A softly lit, minimalist photography setup intended for digital wardrobe capture. A blank, neutral-toned wall with subtle, elegant shadows. A high-end smartphone camera perspective, clean and sophisticated. The aesthetic is modern, dark-mode Obsidian Rose themed, with a hint of warm, cinematic studio lighting illuminating the center area where a garment would be placed." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1j945Yj9AclW5hFmL-8lydVFR48vnoBVhg1a3D35IBJLfFC5QiwT-L7HrqZMt4BKDX484njSUk5AD0KVuDT-u_l5JkJbk4UonQhLv5u9PnzSglB_ypLmdf5KcKEVacSVcutBWWuYyBxuP6R7Lobdu-BsCwawdlUy-NYH52ak6ogsxskZXRN9w1xpGDhnS70GFcmH9eIfonZhlHXzHhXNOGFgK3lbKh0-G80Hl5B7646kgCjlXW9HF')"></div>
+<!-- Live Badge -->
+<div class="absolute top-4 left-4 flex items-center gap-1.5 bg-obsidian-rose-bg/60 backdrop-blur-md px-2.5 py-1 rounded-full border border-divider">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<span class="font-caption text-[10px] uppercase tracking-wider text-text-secondary font-medium">Live</span>
+</div>
+<!-- Corner Brackets -->
+<div class="absolute top-6 left-6 w-8 h-8 border-t-2 border-l-2 border-primary-container/40 rounded-tl-lg"></div>
+<div class="absolute top-6 right-6 w-8 h-8 border-t-2 border-r-2 border-primary-container/40 rounded-tr-lg"></div>
+<div class="absolute bottom-6 left-6 w-8 h-8 border-b-2 border-l-2 border-primary-container/40 rounded-bl-lg"></div>
+<div class="absolute bottom-6 right-6 w-8 h-8 border-b-2 border-r-2 border-primary-container/40 rounded-br-lg"></div>
+<!-- Alignment Guide (Hanger Silhouette) -->
+<div class="relative w-48 h-64 border-2 border-dashed border-primary-container/30 rounded-[20px] flex items-center justify-center pointer-events-none opacity-80">
+<span class="material-symbols-outlined text-6xl text-primary-container/30" data-icon="checkroom" style="font-variation-settings: 'wght' 200;">checkroom</span>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="w-full flex items-center justify-center gap-12 mt-10 z-20">
+<!-- Gallery Import Button -->
+<div class="flex flex-col items-center gap-2 transform translate-y-2">
+<button class="w-12 h-12 rounded-full bg-obsidian-rose-surface border border-divider flex items-center justify-center text-text-secondary hover:text-obsidian-rose-accent-strong hover:border-obsidian-rose-accent-strong/30 transition-all haptic-pulse shadow-[0_4px_16px_rgba(0,0,0,0.24)]">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</button>
+<span class="font-caption text-[11px] text-text-secondary">Gallery</span>
+</div>
+<!-- Shutter Button -->
+<button class="relative flex items-center justify-center w-[76px] h-[76px] rounded-full border-2 border-primary-container haptic-pulse group focus:outline-none">
+<div class="w-[64px] h-[64px] rounded-full bg-primary-container transition-transform duration-200 group-active:scale-95 shadow-[0_0_20px_rgba(232,180,200,0.3)]"></div>
+</button>
+<!-- Spacer to balance Gallery button -->
+<div class="w-12 opacity-0 pointer-events-none flex flex-col items-center gap-2 transform translate-y-2">
+<div class="w-12 h-12"></div>
+<span class="font-caption text-[11px]">Spacer</span>
+</div>
+</div>
+</main>
+<!-- Footer Guidance -->
+<footer class="w-full pb-8 pt-4 px-8 z-10">
+<p class="font-caption text-[11px] text-[#8F8993] text-center leading-relaxed">
+                Lay piece flat or hang against a neutral surface<br/>for optimal AI background isolation.
+            </p>
+</footer>
+</div>
+<script>
+        // Simple toggle for the flash icon
+        const flashToggle = document.getElementById('flash-toggle');
+        const flashIcon = document.getElementById('flash-icon');
+        let flashOn = false;
+
+        flashToggle.addEventListener('click', () => {
+            flashOn = !flashOn;
+            if (flashOn) {
+                flashIcon.textContent = 'flash_on';
+                flashToggle.classList.add('bg-obsidian-rose-surface-alt');
+            } else {
+                flashIcon.textContent = 'flash_off';
+                flashToggle.classList.remove('bg-obsidian-rose-surface-alt');
+            }
+        });
+    </script>
+</body></html>

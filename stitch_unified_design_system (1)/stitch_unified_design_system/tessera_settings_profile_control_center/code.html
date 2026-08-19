@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tessera - Settings &amp; Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed": "#301120",
+                        "on-primary": "#482535",
+                        "surface": "#141315",
+                        "primary-fixed-dim": "#edb8cc",
+                        "on-tertiary": "#203619",
+                        "primary-fixed": "#ffd8e6",
+                        "on-secondary-container": "#004e36",
+                        "surface-dim": "#141315",
+                        "surface-container-high": "#2b292c",
+                        "text-secondary": "#B8AEB2",
+                        "on-tertiary-fixed": "#0b2006",
+                        "error": "#ffb4ab",
+                        "outline": "#9c8d91",
+                        "inverse-on-surface": "#313032",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "inverse-primary": "#7c5264",
+                        "surface-variant": "#363436",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "on-background": "#e6e1e4",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "text-primary": "#F5F0F0",
+                        "tertiary-fixed": "#cfebc1",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "background": "#141315",
+                        "tertiary-container": "#afcaa2",
+                        "on-tertiary-container": "#3e5636",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "primary": "#ffd2e2",
+                        "inverse-surface": "#e6e1e4",
+                        "obsidian-rose-surface": "#17141A",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "surface-container-lowest": "#0f0e10",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#4f4448",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "emerald-eclipse-bg": "#060B08",
+                        "on-primary-container": "#6b4455",
+                        "primary-container": "#e8b4c8",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "on-secondary": "#003826",
+                        "secondary-container": "#00c991",
+                        "secondary": "#41e5ab",
+                        "on-surface-variant": "#d3c2c7",
+                        "on-error": "#690005",
+                        "surface-tint": "#edb8cc",
+                        "surface-container-low": "#1c1b1d",
+                        "surface-container-highest": "#363436",
+                        "on-surface": "#e6e1e4",
+                        "on-secondary-fixed": "#002115",
+                        "emerald-eclipse-surface": "#101815",
+                        "secondary-fixed": "#5ffdc1",
+                        "error-container": "#93000a",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "surface-bright": "#3a383b",
+                        "surface-container": "#201f21",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "tertiary": "#cbe6bd",
+                        "on-secondary-fixed-variant": "#005139"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "vibe-gap": "8px",
+                        "header-gap": "28px",
+                        "card-padding": "24px",
+                        "stack-overlap": "-12px"
+                    },
+                    fontFamily: {
+                        "display": ["Inter"],
+                        "numeral": ["Inter"],
+                        "caption": ["Inter"],
+                        "body": ["Inter"],
+                        "title": ["Inter"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+                    },
+                    fontSize: {
+                        "display": ["34px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "numeral": ["28px", { "lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "title": ["22px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background: radial-gradient(circle at 50% 15%, #221820 0%, #0B0A0C 70%);
+            background-color: #0B0A0C;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: #F5F0F0;
+        }
+        
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.1);
+            border-radius: 4px;
+        }
+        
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #e8b4c8;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #e8b4c8;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-body antialiased flex flex-col pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-obsidian-rose-bg bg-opacity-90 backdrop-blur-md z-40 border-b border-divider md:hidden">
+<div class="flex justify-between items-center px-header-gap h-16 w-full">
+<button class="text-text-secondary hover:text-primary transition-colors scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-title text-title font-bold text-text-primary">Control Center</h1>
+<button class="text-text-secondary hover:text-primary transition-colors scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Web Navigation Cluster (Hidden on Mobile) -->
+<header class="hidden md:flex w-full top-0 sticky bg-obsidian-rose-bg bg-opacity-90 backdrop-blur-md z-40 border-b border-divider items-center justify-between px-8 h-20">
+<h1 class="font-title text-title font-extrabold text-text-primary tracking-tight">Control Center</h1>
+<nav class="flex gap-8">
+<a class="font-caption text-caption text-text-secondary hover:opacity-80 transition-opacity flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">today</span> Today
+            </a>
+<a class="font-caption text-caption text-text-secondary hover:opacity-80 transition-opacity flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">checkroom</span> Wardrobe
+            </a>
+<a class="font-caption text-caption text-text-secondary hover:opacity-80 transition-opacity flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span> Studio
+            </a>
+<a class="font-caption text-caption text-primary flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">settings</span> Settings
+            </a>
+</nav>
+</header>
+<main class="w-full max-w-[600px] mx-auto px-4 md:px-8 py-6 flex flex-col gap-8">
+<!-- Profile Section -->
+<section class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-obsidian-rose-surface-alt border-2 border-primary-container overflow-hidden shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A detailed digital avatar portrait of a modern stylish person, minimalist aesthetic, deep black background with soft pink lighting accents, high resolution, professional digital art, 50-100 words" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1wR1UTdeM050Sd2zgIEEpbGWfWUzyYbx-ghUQzdB6RwVz20ucXw-Wljr95QI_ccpV-G_BYs1fN2ErIKEx3RkQe7020hATuHFtOW5W7ItauRCNaR752khCQP3bCdIpo_9_c6OorBqHnYtJO2pKvsU5FiO-xckqDD9ncadHJLM-kRYkRfRwVEaoWR5ElSKqOM9wCBqIe6Ggb3oJgDaLIPvqiq3RIjDGmLFm1xSKncUomQXdKs2p-jaY"/>
+</div>
+<div class="flex flex-col">
+<span class="text-[15px] font-bold text-text-primary">Kester</span>
+<span class="text-[12px] text-text-secondary font-medium">Edit profile</span>
+</div>
+</section>
+<!-- Appearance Section -->
+<section class="flex flex-col gap-3">
+<h2 class="text-[11px] font-mono text-text-secondary uppercase tracking-widest pl-1">Appearance</h2>
+<div class="flex gap-4">
+<!-- Theme Card 1: Active -->
+<button class="flex-1 bg-obsidian-rose-surface rounded-[14px] p-4 border-[1.5px] border-primary-container flex flex-col gap-3 items-start transition-transform active:scale-[0.98]">
+<div class="w-full h-20 rounded-lg" style="background: linear-gradient(135deg, #0B0A0C, #E8B4C8);"></div>
+<span class="font-body text-[14px] font-medium text-text-primary">Obsidian Rose</span>
+</button>
+<!-- Theme Card 2: Inactive -->
+<button class="flex-1 bg-obsidian-rose-surface rounded-[14px] p-4 border border-divider flex flex-col gap-3 items-start opacity-70 hover:opacity-100 transition-all active:scale-[0.98]">
+<div class="w-full h-20 rounded-lg" style="background: linear-gradient(135deg, #060B08, #2ED9A0);"></div>
+<span class="font-body text-[14px] font-medium text-text-secondary">Emerald Eclipse</span>
+</button>
+</div>
+</section>
+<!-- Style Profile Card -->
+<section class="bg-obsidian-rose-surface rounded-[16px] border border-divider overflow-hidden flex flex-col">
+<button class="w-full flex justify-between items-center p-4 hover:bg-surface-variant transition-colors border-b border-divider">
+<span class="font-body text-[15px] text-text-primary">Head shape</span>
+<div class="flex items-center gap-2 text-text-secondary">
+<span class="text-[14px]">Oval</span>
+<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="m9 18 6-6-6-6"></path></svg>
+</div>
+</button>
+<button class="w-full flex justify-between items-center p-4 hover:bg-surface-variant transition-colors">
+<span class="font-body text-[15px] text-text-primary">Current hairstyle</span>
+<div class="flex items-center gap-2 text-text-secondary">
+<span class="text-[14px]">Textured crop</span>
+<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="m9 18 6-6-6-6"></path></svg>
+</div>
+</button>
+</section>
+<!-- Closet & Location Card -->
+<section class="bg-obsidian-rose-surface rounded-[16px] border border-divider overflow-hidden flex flex-col">
+<button class="w-full flex justify-between items-center p-4 hover:bg-surface-variant transition-colors border-b border-divider group">
+<span class="font-body text-[15px] text-text-primary">Mark everything available</span>
+<svg class="text-text-secondary group-hover:rotate-180 transition-transform duration-500" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+</button>
+<button class="w-full flex justify-between items-center p-4 hover:bg-surface-variant transition-colors">
+<span class="font-body text-[15px] text-text-primary">Weather location</span>
+<div class="flex items-center gap-2 text-text-secondary">
+<span class="text-[14px]">Auto</span>
+<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="m9 18 6-6-6-6"></path></svg>
+</div>
+</button>
+</section>
+<!-- Privacy Card -->
+<section class="bg-obsidian-rose-surface rounded-[16px] border border-divider overflow-hidden flex flex-col mb-10">
+<div class="p-4 border-b border-divider bg-obsidian-rose-surface-alt bg-opacity-50">
+<p class="font-body text-[11px] text-text-secondary leading-relaxed">Your closet is private. Nothing here is shared or visible to anyone else.</p>
+</div>
+<button class="w-full flex justify-between items-center p-4 hover:bg-surface-variant transition-colors border-b border-divider">
+<span class="font-body text-[15px] text-text-primary">Export my data</span>
+<svg class="text-text-secondary" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+</button>
+<div class="w-full flex justify-between items-center p-4 hover:bg-surface-variant transition-colors">
+<span class="font-body text-[15px] text-text-primary">Notifications</span>
+<!-- Toggle Switch -->
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-transparent top-[2px] left-[2px]" id="toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out shadow-inner border border-divider" for="toggle"></label>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-4 left-4 right-4 h-[60px] rounded-[999px] bg-obsidian-rose-surface border border-divider z-50 flex justify-around items-center px-4 shadow-[0_8px_32px_rgba(0,0,0,0.32)] backdrop-blur-xl">
+<a class="flex flex-col items-center justify-center text-text-secondary opacity-60 hover:text-primary transition-colors scale-90 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined text-[24px]">today</span>
+<span class="font-caption text-[10px] mt-1">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary opacity-60 hover:text-primary transition-colors scale-90 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined text-[24px]">checkroom</span>
+<span class="font-caption text-[10px] mt-1">Wardrobe</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary opacity-60 hover:text-primary transition-colors scale-90 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined text-[24px]">auto_awesome</span>
+<span class="font-caption text-[10px] mt-1">Studio</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1.5 transition-colors scale-90 active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-caption text-[10px] mt-0.5 font-bold">Settings</span>
+</a>
+</nav>
+</body></html>

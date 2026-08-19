@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Tessera - Hair Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "text-secondary": "#8F8993",
+                        "on-primary-fixed-variant": "#623b4c",
+                        "tertiary": "#cbe6bd",
+                        "obsidian-rose-bg": "#0B0A0C",
+                        "error-container": "#93000a",
+                        "emerald-eclipse-accent-strong": "#1FB582",
+                        "on-background": "#e6e1e4",
+                        "text-primary": "#F5F0F0",
+                        "surface-container-high": "#2b292c",
+                        "on-secondary": "#003826",
+                        "surface-tint": "#edb8cc",
+                        "tertiary-fixed": "#cfebc1",
+                        "primary-fixed": "#ffd8e6",
+                        "inverse-on-surface": "#313032",
+                        "surface-container-low": "#1c1b1d",
+                        "surface-container-highest": "#363436",
+                        "secondary-fixed": "#5ffdc1",
+                        "tertiary-container": "#afcaa2",
+                        "secondary": "#41e5ab",
+                        "surface-container-lowest": "#0f0e10",
+                        "on-surface-variant": "#d3c2c7",
+                        "primary-container": "#e8b4c8",
+                        "emerald-eclipse-bg": "#060B08",
+                        "primary-fixed-dim": "#edb8cc",
+                        "secondary-fixed-dim": "#39e0a6",
+                        "outline": "#9c8d91",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e6e1e4",
+                        "tertiary-fixed-dim": "#b3cea6",
+                        "on-secondary-fixed": "#002115",
+                        "surface-container": "#201f21",
+                        "surface-dim": "#120F15",
+                        "surface-active": "#221B26",
+                        "outline-variant": "#4f4448",
+                        "surface": "#141315",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#7c5264",
+                        "secondary-container": "#00c991",
+                        "on-tertiary-fixed": "#0b2006",
+                        "on-primary": "#482535",
+                        "obsidian-rose-surface-alt": "#1F1A21",
+                        "on-tertiary": "#203619",
+                        "obsidian-rose-accent-strong": "#D98FAA",
+                        "background": "#141315",
+                        "on-secondary-container": "#004e36",
+                        "on-error": "#690005",
+                        "on-secondary-fixed-variant": "#005139",
+                        "obsidian-rose-surface": "#17141A",
+                        "emerald-eclipse-surface-alt": "#16211C",
+                        "divider": "rgba(255,255,255,0.08)",
+                        "emerald-eclipse-surface": "#101815",
+                        "on-tertiary-container": "#3e5636",
+                        "on-tertiary-fixed-variant": "#364d2e",
+                        "on-surface": "#e6e1e4",
+                        "primary": "#ffd2e2",
+                        "surface-variant": "#363436",
+                        "on-primary-container": "#3A1420",
+                        "surface-bright": "#3a383b",
+                        "on-primary-fixed": "#301120"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-overlap": "-12px",
+                        "header-gap": "28px",
+                        "vibe-gap": "8px",
+                        "card-padding": "24px"
+                    },
+                    "fontFamily": {
+                        body: ["Inter"],
+                        title: ["Inter"],
+                        numeral: ["Inter"],
+                        caption: ["Inter"],
+                        display: ["Inter"],
+                        mono: ["JetBrains Mono", "monospace"],
+                    },
+                    "fontSize": {
+                        "body": ["15px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "title": ["22px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "numeral": ["28px", {"lineHeight": "32px", "letterSpacing": "0px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "display": ["34px", {"lineHeight": "40px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 20%, #221820 0%, #0B0A0C 70%);
+            color: #F5F0F0;
+        }
+        #app-root {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            height: 100vh;
+            width: 100%;
+            max-width: 390px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="antialiased font-body selection:bg-primary-container selection:text-on-primary-container">
+<div class="grid grid-rows-[auto_1fr_auto] h-full w-full max-w-[390px] mx-auto relative p-[16px_20px_20px_20px]" id="app-root">
+<!-- Header -->
+<header class="w-full grid grid-cols-3 items-center h-[36px] mb-4 relative z-50">
+<button class="text-text-primary hover:opacity-80 transition-opacity justify-self-start">
+<i class="ti ti-arrow-left text-[18px] text-[#F5F0F0]"></i>
+</button>
+<h1 class="font-mono text-[12px] font-bold text-text-secondary tracking-[2px] justify-self-center text-center">HAIR SETUP</h1>
+<div class="justify-self-end"></div>
+</header>
+<!-- Main Card -->
+<main class="flex flex-col bg-[#17141A] rounded-[32px] border border-divider shadow-sm overflow-hidden flex-1 relative">
+<div class="flex-1 overflow-y-auto p-[24px_18px] flex flex-col gap-6">
+<!-- Header Stack -->
+<div class="flex flex-col gap-2 text-center">
+<h2 class="text-[20px] font-bold text-text-primary leading-tight">Which shape fits you best?</h2>
+<p class="text-[12.5px] text-text-secondary leading-relaxed">Compare your forehead, cheekbones, and jaw — whichever's widest is your best clue.</p>
+</div>
+<!-- Help Trigger -->
+<button class="w-full bg-[#1F1A21] rounded-[12px] p-3 flex items-center justify-between gap-2 hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-2">
+<i class="ti ti-help-circle text-primary-container text-[18px]"></i>
+<span class="text-[12px] text-text-primary">Not sure? Tap for a 10-second check</span>
+</div>
+<i class="ti ti-chevron-down text-text-secondary text-[14px]"></i>
+</button>
+<!-- Shape Selection Grid -->
+<div class="grid grid-cols-2 gap-4 mt-2">
+<!-- Tile 1: Oval (Active) -->
+<button class="tile-active relative flex flex-col items-center justify-center p-4 rounded-[16px] border-[2px] border-[#E8B4C8] bg-[#221B26] transition-all group">
+<div class="h-20 w-full mb-2 flex items-center justify-center">
+<img alt="Oval" class="h-full object-contain filter invert-[.85] sepia-[.1] saturate-[.7] hue-rotate-[300deg] brightness-[.9]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLKN-MjtJxh9ON0M130XpKx_lu7x-B_wcWWnZf_nQ8ojq8VLoQfNaBLP9rP58bI865RKjlD0opvQK7hqcV4Sp-qF_5FlO39BoNLMftSoey6TzgTfjrXYPy2zqvG3B6hgvEFAQlEBZzL70tAiCgs1t18uC6dHLwR33Og_G_wfL3X0AbrSEbcIe2mAy57WjXZBtdwZ9z-FH6eFya0G815zTCeBhFbopULjFXYhnFh1e6qebGGhomkJfY"/>
+</div>
+<span class="text-[14px] text-text-primary font-medium">Oval</span>
+<span class="text-[11px] text-primary-container mt-1">Widest at cheeks</span>
+<div class="absolute top-2 right-2 w-5 h-5 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+<i class="ti ti-check text-[12px]"></i>
+</div>
+</button>
+<!-- Tile 2: Round -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[rgba(255,255,255,0.12)] bg-[#120F15] hover:bg-white/5 transition-colors group">
+<div class="h-20 w-full mb-2 flex items-center justify-center">
+<img alt="Round" class="h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR2K2rAEa3Ca8fj_wTEsBOXXqrRDzuxRyMLf29TiZ50sAW8Yo9Mjdb1HzxAjiAdglvJqUHNW578c8lAhlqKg8Z03PVDBJtA9fVQxjCeCisJpauaNGHKw4DEa1R4GHhO2_QDkXkU0rz-Q7kaQXbTGVG0TkYN78_ps05_PXIup5gxjHWozLGfV3a4y49dH1FNjbdwmUg9cEYxG4SYIfk_nXorwP4azsnYvjw2Pkecb7ulsxTzmCyMb5R"/>
+</div>
+<span class="text-[14px] text-text-secondary group-hover:text-text-primary transition-colors">Round</span>
+<span class="text-[11px] text-text-secondary mt-1">Equal width &amp; length</span>
+</button>
+<!-- Tile 3: Square -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[rgba(255,255,255,0.12)] bg-[#120F15] hover:bg-white/5 transition-colors group">
+<div class="h-20 w-full mb-2 flex items-center justify-center">
+<img alt="Square" class="h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALb7fIdMI286zqkb5QZmOsyv3tmrIg2177GBZdStvRK-TdkjcnEZqwlVDUFRDz3vBnp2e1OQPDmZjSIypZif6bfe_3PDIdlYHxKj7wbn4cGVPYGEnRnjx_bhtYrrm7Icuqpcs4Knd-L_7Uwabz-eatshtTPPUz77U11sH8W6d2c61f_wL-ANBVlN4UGZdE-Z3D-ZN3Qo1rp1PmmGEfL6HK517hWsAmQR0wSA8q3vQzr4bhtgavJ4Ev"/>
+</div>
+<span class="text-[14px] text-text-secondary group-hover:text-text-primary transition-colors">Square</span>
+<span class="text-[11px] text-text-secondary mt-1">Strong, angular jaw</span>
+</button>
+<!-- Tile 4: Heart -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[rgba(255,255,255,0.12)] bg-[#120F15] hover:bg-white/5 transition-colors group">
+<div class="h-20 w-full mb-2 flex items-center justify-center">
+<img alt="Heart" class="h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIVx7GRJXx_m1MCdbWoUue62zzlYSR8Zn8RTKqifm0ku-5t2YZA3PDiVHKLb7s3_KBMewPHbn6-A4IYmUZuAM5TWjTWtiS09ybPvCqhsykjEg8veCfg1Gil7TI8ibNIAbMsL8E0r2oVEgnHlwVDZkbZRN7jKObhsPKGKOlrh5maAcXitruarqYO8fLbSPFXo2zO1mhjH6of4xoEU7h_IMTeQFIDqwljPDef5MCIc6KpYeiafp5Mjmh"/>
+</div>
+<span class="text-[14px] text-text-secondary group-hover:text-text-primary transition-colors">Heart</span>
+<span class="text-[11px] text-text-secondary mt-1">Widest at forehead</span>
+</button>
+<!-- Tile 5: Diamond -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[rgba(255,255,255,0.12)] bg-[#120F15] hover:bg-white/5 transition-colors group">
+<div class="h-20 w-full mb-2 flex items-center justify-center">
+<img alt="Diamond" class="h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjgVq-3fCfOXRvsMTCg8NBgh8H9Ne0oi9r7P6vHXUmglrpYbwtt58pwj_2OXyGjYHUiotb5fkDFgnFrxhJAa4AlNVGGG3uHis9MgPVNsGpjKrHlF_O1awzE4W41DGWJMldeEQhR1xaad4iQDAbSwQijzL85cK7hBNZBZ04VaATvsT1Z3efCK5oHHMeIA7lz7ReooOIam6cYS5kYCbSzLj5AG-9uvEP923bfh42E_jRLXF_SXLEjRJA"/>
+</div>
+<span class="text-[14px] text-text-secondary group-hover:text-text-primary transition-colors">Diamond</span>
+<span class="text-[11px] text-text-secondary mt-1">Cheekbones widest</span>
+</button>
+<!-- Tile 6: Oblong -->
+<button class="relative flex flex-col items-center justify-center p-4 rounded-[16px] border border-[rgba(255,255,255,0.12)] bg-[#120F15] hover:bg-white/5 transition-colors group">
+<div class="h-20 w-full mb-2 flex items-center justify-center">
+<img alt="Oblong" class="h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUlHJwtalPRzyXA59240WgqztUcyF33pk2rqRprjXBN9doHnmxd4flNcwv1cTSUjTPpm9aFjxaZZC9-vJlqwIqv7KE-ay5zs7JP5t8kPveUnIDYYE2BNUn_q_rMIqge_rt7GMTC9QPGVIToatSdHCDcBTMXxcTqOAuJI_5CeAteUo_uHemBO3DsVWbrfPwRqbVwriu8QlDpEqNYVbD-78dYWfZxWCOV0yeX904SY3oboh0gRRwIYjD"/>
+</div>
+<span class="text-[14px] text-text-secondary group-hover:text-text-primary transition-colors">Oblong</span>
+<span class="text-[11px] text-text-secondary mt-1">Long, equal widths</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Actions -->
+<div class="flex flex-col gap-6 items-center mt-6">
+<button class="text-[13px] text-text-secondary hover:text-text-primary transition-colors underline underline-offset-4">
+            Not sure — I'll figure it out later
+        </button>
+<button class="w-full h-[54px] rounded-[999px] bg-gradient-to-r from-[#E8B4C8] to-[#D98FAA] text-[#3A1420] text-[16px] font-semibold active:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+            Confirm Shape
+            <i class="ti ti-arrow-right text-[18px]"></i>
+</button>
+</div>
+<div class="h-[12px]"></div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const tiles = document.querySelectorAll('.grid > button');
+        
+        tiles.forEach(tile => {
+            tile.addEventListener('click', () => {
+                // Remove active state from all
+                tiles.forEach(t => {
+                    t.classList.remove('tile-active');
+                    t.classList.remove('bg-[#221B26]', 'border-[#E8B4C8]', 'border-[2px]');
+                    t.classList.add('border-[rgba(255,255,255,0.12)]', 'border', 'bg-[#120F15]');
+                    
+                    const img = t.querySelector('img');
+                    if(img) {
+                        img.classList.remove('filter', 'invert-[.85]', 'sepia-[.1]', 'saturate-[.7]', 'hue-rotate-[300deg]', 'brightness-[.9]');
+                        img.classList.add('opacity-60');
+                    }
+                    
+                    const check = t.querySelector('.absolute.top-2');
+                    if (check) check.remove();
+                    
+                    const text = t.querySelector('span.text-\\[14px\\]');
+                    if (text) {
+                        text.classList.remove('text-text-primary', 'font-medium');
+                        text.classList.add('text-text-secondary');
+                    }
+                    const subText = t.querySelector('span.text-\\[11px\\]');
+                    if (subText) {
+                        subText.classList.remove('text-primary-container');
+                        subText.classList.add('text-text-secondary');
+                    }
+                });
+
+                // Add active state to clicked
+                tile.classList.add('tile-active');
+                tile.classList.remove('border-[rgba(255,255,255,0.12)]', 'border', 'bg-[#120F15]');
+                tile.classList.add('border-[#E8B4C8]', 'border-[2px]', 'bg-[#221B26]');
+                
+                const img = tile.querySelector('img');
+                if(img) {
+                    img.classList.remove('opacity-60', 'group-hover:opacity-100');
+                    img.classList.add('filter', 'invert-[.85]', 'sepia-[.1]', 'saturate-[.7]', 'hue-rotate-[300deg]', 'brightness-[.9]');
+                }
+                
+                const text = tile.querySelector('span.text-\\[14px\\]');
+                if (text) {
+                    text.classList.add('text-text-primary', 'font-medium');
+                    text.classList.remove('text-text-secondary');
+                }
+                const subText = tile.querySelector('span.text-\\[11px\\]');
+                if (subText) {
+                    subText.classList.remove('text-text-secondary');
+                    subText.classList.add('text-primary-container');
+                }
+
+                // Add checkmark
+                if (!tile.querySelector('.absolute.top-2')) {
+                    const checkMark = document.createElement('div');
+                    checkMark.className = 'absolute top-2 right-2 w-5 h-5 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center';
+                    checkMark.innerHTML = `<i class="ti ti-check text-[12px]"></i>`;
+                    tile.appendChild(checkMark);
+                }
+                
+                if (navigator.vibrate) {
+                    navigator.vibrate(50);
+                }
+            });
+        });
+    });
+</script>
+</body></html>
